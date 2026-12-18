@@ -1,0 +1,103 @@
+{
+  "maj": "2026-12-17T20:00:00+01:00",
+  "avis": [
+    {
+      "deps": ["43"],
+      "publie": "2026-12-17T20:00:00+01:00",
+      "titre": "Deux coups de vent, un front froid sans conséquence, Noël encore indécis",
+      "points": [
+        "Vendredi, le front froid passe affaibli : peu de pluie après la matinée. Un saupoudrage n'est pas exclu le soir, mais seulement au-dessus de 1 400 m environ, donc pas sur le plateau.",
+        "Samedi, second coup de vent de sud de 8 h jusqu'à 1 h du matin, aussi fort que le premier. Les crêtes et plateaux de l'est du département sont les plus exposés, avec des pointes au-dessus de ce qu'affichent les modèles.",
+        "Samedi soir et dans la nuit, le refroidissement rend probable un premier saupoudrage sur les reliefs.",
+        "Dimanche à mardi, l'air froid donne des averses et giboulées dès la moyenne altitude. Les détails restent à confirmer.",
+        "Pour Noël, une chance sur deux d'avoir du froid : les modèles changent d'avis d'un calcul à l'autre, rien de fiable avant ce week-end."
+      ],
+      "jours": {
+        "2026-12-17": "Premier coup de vent de sud ce soir et cette nuit. Sur les reliefs de l'est, attendez-vous à des rafales plus fortes que les chiffres affichés.",
+        "2026-12-18": "Front froid très atténué : la pluie cesse en matinée. Saupoudrage possible le soir, au mieux très léger et au-dessus de 1 400 m.",
+        "2026-12-19": "Second coup de vent de 8 h à 1 h du matin, aussi fort que le premier. Premiers flocons probables le soir sur les reliefs.",
+        "2026-12-20": "Bascule dans l'air froid : averses ou giboulées dès la moyenne altitude.",
+        "2026-12-21": "Air froid, giboulées possibles, à confirmer.",
+        "2026-12-22": "Toujours froid, scénario encore incertain.",
+        "2026-12-25": "Trop tôt pour choisir entre retour de la douceur et maintien du froid."
+      }
+    },
+    {
+      "deps": ["38"],
+      "publie": "2026-12-17T20:00:00+01:00",
+      "titre": "Vendredi gris, week-end perturbé et neigeux en montagne",
+      "points": [
+        "Vendredi, ciel très nuageux avec quelques ondées le matin, plus régulières en Oisans. L'après-midi, un passage pluvieux plus actif traverse l'ouest du département. Neige au-dessus de 1 500 à 1 600 m, rafales de sud de 50 à 60 km/h en plaine.",
+        "Samedi, des averses toute la journée, puis une perturbation active le soir. La neige descend vers 1 200 à 1 400 m, voire 1 000 m dans l'ouest.",
+        "Dimanche matin, 25 à 35 cm de neige fraîche au-dessus de 2 000 m. Les averses continuent dimanche et lundi, en neige dès 1 000 à 1 300 m.",
+        "Nouvelle perturbation mardi, puis temps plus froid et plus sec à partir de mercredi. Fiabilité moyenne au-delà de dimanche."
+      ],
+      "jours": {
+        "2026-12-18": "Ondées le matin, passage pluvieux plus actif l'après-midi à l'ouest, neige au-dessus de 1 500–1 600 m, rafales de 50 à 60 km/h en plaine.",
+        "2026-12-19": "Averses toute la journée, perturbation active le soir. Neige vers 1 200–1 400 m, voire 1 000 m dans l'ouest.",
+        "2026-12-20": "Averses, neige dès 1 100–1 300 m. Au réveil, 25 à 35 cm de neige fraîche au-dessus de 2 000 m.",
+        "2026-12-21": "Giboulées, neige vers 1 000–1 200 m, 5 à 10 cm au plus.",
+        "2026-12-22": "Nouvelle perturbation, neige en montagne.",
+        "2026-12-23": "Plus froid, plus sec, éclaircies."
+      }
+    },
+    {
+      "deps": ["73", "05"],
+      "publie": "2026-12-17T20:00:00+01:00",
+      "titre": "Neige à la frontière vendredi, week-end neigeux, puis froid sec",
+      "points": [
+        "Vendredi, temps de sud : la frontière italienne est bouchée du Galibier au Thabor, avec 15 à 20 cm au-dessus de 1 600–1 800 m. Ailleurs, le foehn laisse une matinée souvent sèche.",
+        "Samedi, des averses, moins fréquentes en Tarentaise et Maurienne sous le foehn, puis une perturbation active le soir avec la neige vers 1 200–1 400 m.",
+        "Dimanche matin, 15 à 25 cm de neige fraîche au-dessus de 2 000 m, seulement 2 à 5 cm vers 1 400 m en Tarentaise. Encore 5 à 10 cm d'ici lundi.",
+        "Nouvelle perturbation mardi, puis froid et sec à partir de mercredi."
+      ],
+      "jours": {
+        "2026-12-18": "Frontière italienne bouchée : 15 à 20 cm au-dessus de 1 600–1 800 m du Galibier au Thabor. Foehn ailleurs, averses l'après-midi.",
+        "2026-12-19": "Averses, plus rares sous le foehn, puis perturbation active le soir, neige vers 1 200–1 400 m.",
+        "2026-12-20": "15 à 25 cm au-dessus de 2 000 m au réveil, averses de neige dès 1 100–1 300 m.",
+        "2026-12-21": "Giboulées de neige, 5 à 10 cm au plus.",
+        "2026-12-22": "Nouvelle perturbation neigeuse.",
+        "2026-12-23": "Froid, plus sec, éclaircies."
+      }
+    },
+    {
+      "deps": ["74"],
+      "publie": "2026-12-17T20:00:00+01:00",
+      "titre": "Foehn, week-end très arrosé, puis neige jusqu'en vallée lundi",
+      "points": [
+        "Jeudi soir et nuit, foehn fort sur les hauts massifs, avec des rafales possibles jusque dans les vallées, notamment à Chamonix.",
+        "Vendredi, encore des rafales en début de matinée, puis amélioration avec de nombreux passages nuageux.",
+        "Samedi, des averses très fréquentes, avec une limite pluie-neige vers 1 700 m qui descend à 1 400 m la nuit. Dimanche matin : 10 à 15 cm vers 1 400 m, 15 à 25 cm au-dessus de 2 000 m.",
+        "Dimanche, limite vers 1 200 m. Lundi, neige jusqu'à 700 puis 500 m, mais en faible quantité.",
+        "De mardi à jeudi, froid avec −3 à −6 °C le matin en vallée. Confiance encore faible."
+      ],
+      "jours": {
+        "2026-12-17": "Foehn fort la nuit, rafales possibles jusque dans les vallées.",
+        "2026-12-18": "Rafales en début de matinée, puis amélioration avec de nombreux passages nuageux.",
+        "2026-12-19": "Averses très fréquentes, limite pluie-neige vers 1 700 m puis 1 400 m la nuit.",
+        "2026-12-20": "Limite pluie-neige vers 1 200 m. 15 à 25 cm de neige fraîche au-dessus de 2 000 m au réveil.",
+        "2026-12-21": "Neige jusqu'à 700 puis 500 m, cumul faible.",
+        "2026-12-22": "Froid, confiance faible.",
+        "2026-12-23": "Froid et plus sec.",
+        "2026-12-24": "Froid, −6 °C le matin en vallée."
+      }
+    },
+    {
+      "deps": ["06", "83"],
+      "publie": "2026-12-17T20:00:00+01:00",
+      "titre": "Épisode pluvieux vendredi, neige dans le Mercantour",
+      "points": [
+        "Vendredi, des pluies fréquentes et parfois soutenues de la fin de nuit à la matinée, avec un orage isolé possible près du littoral. Accalmie l'après-midi, puis un nouveau passage pluvieux entre 18 h et 22 h.",
+        "De jeudi soir à vendredi soir, 20 à 45 mm, localement 50 à 60 mm sur les reliefs exposés.",
+        "Dans le Mercantour, la neige tombe dès 1 200–1 400 m, avec 15 à 30 cm vers 2 000 m d'ici vendredi soir.",
+        "Mer agitée, vagues de 1 à 1,8 m, eau à 16–17 °C. Sur le littoral, 11 à 15 °C l'après-midi.",
+        "Retour du soleil dès lundi, mais le mistral souffle lundi et mardi dans le Var."
+      ],
+      "jours": {
+        "2026-12-18": "Pluies soutenues jusqu'en matinée, orage isolé possible, nouveau passage de 18 h à 22 h. 20 à 45 mm. Neige vers 1 200–1 400 m dans le Mercantour.",
+        "2026-12-21": "Retour du soleil, mistral dans le Var.",
+        "2026-12-22": "Mistral encore soutenu dans le Var."
+      }
+    }
+  ]
+}
