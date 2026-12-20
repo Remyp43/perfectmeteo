@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T17:22:00+01:00",
+  "maj": "2026-12-20T12:35:00+01:00",
   "avis": [
     {
       "deps": [
@@ -15,7 +15,6 @@
         "Pour Noël, une chance sur deux d'avoir du froid : les modèles changent d'avis d'un calcul à l'autre, rien de fiable avant ce week-end."
       ],
       "jours": {
-        "2026-12-19": "Second coup de vent de 8 h à 1 h du matin, aussi fort que le premier. Premiers flocons probables le soir sur les reliefs.",
         "2026-12-20": "Bascule dans l'air froid : averses ou giboulées dès la moyenne altitude.",
         "2026-12-21": "Air froid, giboulées possibles, à confirmer.",
         "2026-12-22": "Toujours froid, scénario encore incertain.",
@@ -26,22 +25,22 @@
       "deps": [
         "38"
       ],
-      "publie": "2026-12-18T21:10:00+01:00",
-      "titre": "Week-end perturbé, neige vers 1 000 m dimanche soir, accalmie avant Noël",
+      "publie": "2026-12-20T12:35:00+01:00",
+      "titre": "Grosse séquence neigeuse de ce soir à mardi dès la moyenne montagne, retour au sec pour Noël",
       "points": [
-        "Samedi, averses fréquentes le matin avec une limite pluie-neige encore haute, vers 1 800–1 900 m. Le soir, de fortes précipitations arrivent par l'ouest et la neige descend vers 1 200–1 400 m, jusqu'à 1 000 m sous les plus fortes averses.",
-        "D'ici dimanche matin, 15 à 20 cm vers 1 800 m et 20 à 25 cm au-dessus de 2 300 m, davantage en bordure des Écrins. Vers 1 300 m, 5 à 10 cm en Préalpes.",
-        "Dimanche après-midi, nouvelles averses, neige vers 1 000–1 100 m le soir. Lundi, neige dès 900–1 000 m le matin, puis éclaircies.",
-        "Mardi, perturbation plus marquée sur les massifs de l'ouest, avec 10 à 25 cm possibles dès 1 500 m, ampleur à affiner. Mercredi et jeudi, temps calme et ensoleillé en montagne, grisaille possible en plaine.",
-        "Vigilance jaune vent et avalanches ce samedi, la vigilance avalanches restant en place dimanche."
+        "La neige tombée cette nuit a déjà blanchi la moyenne montagne, parfois dès 800–900 m dans l'ouest. Ce dimanche, le soleil du matin cède vite la place aux nuages venus de l'ouest : averses dès l'après-midi en plaine et sur les Préalpes, neige vers 1 200–1 400 m, puis giboulées de neige fréquentes la nuit dès 1 000–1 200 m.",
+        "Lundi, ciel bouché et neige durable dès 900–1 100 m le matin, qui faiblit l'après-midi avant de cesser le soir. Entre dimanche après-midi et lundi soir, 10 à 15 cm vers 1 200 m et 15 à 20 cm au-dessus de 1 800 m.",
+        "Mardi, retour rapide de la neige dès 600–800 m sur les Préalpes en fin de nuit, puis vers 800–1 000 m ailleurs. En plus : 5 à 10 cm vers 1 000 m, jusqu'à 10 à 15 cm en Chartreuse et Vercors, et 15 à 20 cm au-dessus de 1 600 m autour de Grenoble. Arrêt le soir.",
+        "Mercredi, temps sec mais encore nuageux le long des Préalpes. Jeudi 24 et Noël, plus ensoleillé avec des températures de saison, et une tendance sèche ensuite. Confiance plutôt bonne jusqu'à mercredi, moyenne au-delà.",
+        "Vigilance jaune avalanches à partir de la mi-journée ce dimanche et toute la journée de lundi."
       ],
       "jours": {
-        "2026-12-19": "Averses le matin, neige vers 1 800–1 900 m. Fortes précipitations le soir, neige vers 1 200–1 400 m. Vigilance jaune vent et avalanches.",
-        "2026-12-20": "Éclaircies le matin, averses l'après-midi, neige vers 1 000–1 100 m le soir. 15 à 25 cm en altitude au réveil. Vigilance jaune avalanches.",
-        "2026-12-21": "Averses le matin, neige dès 900–1 000 m, éclaircies l'après-midi. Froid à 1 500 m.",
-        "2026-12-22": "Journée grise et neigeuse, 10 à 25 cm possibles dès 1 500 m, surtout à l'ouest.",
-        "2026-12-23": "Temps calme, quelques nuages résiduels sur les Préalpes.",
-        "2026-12-24": "Soleil en montagne, grisaille possible en plaine."
+        "2026-12-20": "Éclaircies le matin, averses l'après-midi, neige vers 1 200–1 400 m puis giboulées de neige la nuit dès 1 000–1 200 m. Vigilance jaune avalanches.",
+        "2026-12-21": "Neige durable dès 900–1 100 m le matin, accalmie en fin de journée. 15 à 20 cm au-dessus de 1 800 m depuis dimanche. Vigilance jaune avalanches.",
+        "2026-12-22": "Neige dès 600–800 m sur les Préalpes, 10 à 15 cm en Chartreuse et Vercors vers 1 000 m, 15 à 20 cm en altitude.",
+        "2026-12-23": "Retour au sec, nuages résiduels le long des Préalpes.",
+        "2026-12-24": "Plus ensoleillé, températures de saison.",
+        "2026-12-25": "Noël plutôt ensoleillé et sec. Confiance moyenne."
       }
     },
     {
@@ -49,45 +48,44 @@
         "73",
         "05"
       ],
-      "publie": "2026-12-18T21:10:00+01:00",
-      "titre": "Neige samedi soir, vallées internes moins servies, calme avant Noël",
+      "publie": "2026-12-20T12:35:00+01:00",
+      "titre": "Deux nouvelles vagues de neige jusqu'à mardi, vallées internes moins servies, Noël au soleil",
       "points": [
-        "Samedi, averses le matin mais plus rares de la Maurienne à la Haute-Tarentaise, avec des éclaircies de foehn l'après-midi. Le soir, de fortes précipitations gagnent tous les massifs dans la nuit, neige vers 1 200–1 400 m.",
-        "Dimanche matin, 10 à 15 cm vers 1 800 m dans les massifs internes (Vanoise, Haute-Tarentaise, Haute-Maurienne), 15 à 20 cm ailleurs, 20 à 25 cm au-dessus de 2 300 m. Vers 1 300 m, 10 à 15 cm possibles en Bauges, Beaufortain et Val d'Arly.",
-        "Dimanche, averses l'après-midi et neige vers 1 000–1 100 m le soir, la haute Tarentaise et la haute Maurienne restant peu touchées. Lundi, neige dès 900–1 000 m le matin, puis éclaircies.",
-        "Mardi, nouvelle chute de neige, plus faible dans les vallées internes que sur l'ouest. Mercredi et jeudi, calme et ensoleillé.",
-        "Vigilance jaune avalanches samedi et dimanche en Savoie comme dans les Hautes-Alpes, où s'ajoute une vigilance jaune neige-verglas."
+        "Après la neige de la nuit, belles périodes ensoleillées ce dimanche matin, puis les nuages reviennent par l'ouest. Averses l'après-midi, neige vers 1 200–1 400 m, puis giboulées de neige fréquentes la nuit dès 1 000–1 200 m.",
+        "Lundi, neige durable dès 900–1 100 m le matin, qui s'arrête plus tôt à l'est de la Maurienne. De dimanche après-midi à lundi soir : vers 1 200 m, 5 à 10 cm de la Haute-Tarentaise à la Haute-Maurienne et 10 à 15 cm ailleurs ; au-dessus de 1 800 m, 10 à 15 cm dans les massifs internes et 15 à 20 cm ailleurs.",
+        "Mardi, nouvelle neige dès 600–800 m sur les Préalpes, plus faible en allant vers l'est. En plus : 2 à 5 cm vers 1 000 m en vallées internes, 10 à 15 cm dans les Bauges ; au-dessus de 1 600 m, 10 à 15 cm tout à l'est et 15 à 20 cm ailleurs.",
+        "Mercredi, temps sec avec des nuages résiduels. Jeudi 24 et Noël, plus ensoleillé et de saison, tendance sèche ensuite. Confiance plutôt bonne jusqu'à mercredi, moyenne au-delà.",
+        "Vigilance jaune avalanches en Savoie et dans les Hautes-Alpes à partir de la mi-journée ce dimanche et toute la journée de lundi."
       ],
       "jours": {
-        "2026-12-19": "Averses le matin, éclaircies de foehn l'après-midi en Maurienne et Tarentaise, puis neige le soir vers 1 200–1 400 m. Vigilance jaune avalanches, et neige-verglas dans les Hautes-Alpes.",
-        "2026-12-20": "10 à 25 cm en altitude au réveil, moins en vallées internes. Averses l'après-midi, neige vers 1 000–1 100 m le soir. Vigilance jaune avalanches, et neige-verglas dans les Hautes-Alpes.",
-        "2026-12-21": "Neige dès 900–1 000 m le matin, 2 à 5 cm en altitude, éclaircies l'après-midi.",
-        "2026-12-22": "Journée grise et neigeuse, moins marquée dans les vallées internes.",
-        "2026-12-23": "Temps calme, de plus en plus ensoleillé.",
-        "2026-12-24": "Soleil dominant."
+        "2026-12-20": "Soleil le matin, averses l'après-midi, neige vers 1 200–1 400 m puis dès 1 000–1 200 m la nuit. Vigilance jaune avalanches.",
+        "2026-12-21": "Neige dès 900–1 100 m le matin, fin plus précoce à l'est de la Maurienne, trouées le soir. Vigilance jaune avalanches.",
+        "2026-12-22": "Journée neigeuse, plus faible dans les vallées internes, 15 à 20 cm au-dessus de 1 600 m à l'ouest.",
+        "2026-12-23": "Retour au sec, quelques nuages résiduels.",
+        "2026-12-24": "Plus ensoleillé, températures de saison.",
+        "2026-12-25": "Noël ensoleillé et sec. Confiance moyenne."
       }
     },
     {
       "deps": [
         "74"
       ],
-      "publie": "2026-12-19T17:22:00+01:00",
-      "titre": "Bonne couche de neige cette nuit, encore des flocons jusqu'à mardi, plus calme pour Noël",
+      "publie": "2026-12-20T12:35:00+01:00",
+      "titre": "Encore de la neige jusqu'à mardi, puis froid sec et soleil vers Noël",
       "points": [
-        "Samedi, ciel gris et quelques flocons en altitude, de la pluie sous 1 300 m environ. La neige s'installe en soirée, puis tombe par intermittence dans la nuit jusque vers 1 000 m, avant quelques trouées au petit matin. Vent fort de sud-ouest en altitude, jusqu'à 100 km/h vers 4 000 m.",
-        "D'ici dimanche matin, une vingtaine de centimètres vers 2 000 m autour du Mont-Blanc et quelques centimètres dès 1 000 m. Sur l'ensemble du département, 20 à 25 cm vers 1 800 m et 25 à 35 cm au-dessus de 2 300 m, avec 10 à 15 cm possibles vers 1 300 m dans les Aravis, le Chablais et le Haut-Giffre.",
-        "Dimanche, belles éclaircies le matin, puis retour des averses l'après-midi avec de la neige dès 1 100 m, et vers 900–1 000 m la nuit. Environ 10 à 15 cm de plus vers 2 000 m entre l'après-midi et la nuit. Lundi, encore quelques flocons dès 900 m le matin, puis éclaircies.",
-        "Mardi, nouvelle journée neigeuse, avec des flocons jusque vers 500 m le matin. Mercredi et jeudi, temps plus calme et nettement plus froid, autour de −7 °C au lever du jour jeudi en vallée. Confiance moyenne pour le 24, faible pour Noël et au-delà.",
-        "Vigilance jaune avalanches samedi et dimanche."
+        "Belles éclaircies ce dimanche matin après la neige de la nuit, puis retour des nuages par l'ouest. Averses l'après-midi, neige vers 1 100–1 300 m, puis giboulées fréquentes la nuit avec des flocons jusque vers 900–1 000 m. Encore 10 à 15 cm vers 2 000 m d'ici lundi matin autour du Mont-Blanc.",
+        "Lundi, ciel bouché et neige durable dès 900–1 100 m le matin, qui cesse en fin de journée. De dimanche après-midi à lundi soir, 10 à 15 cm vers 1 200 m et 15 à 20 cm au-dessus de 1 800 m.",
+        "Mardi, nouvelle journée neigeuse avec des flocons jusque vers 500–800 m le matin. En plus : 5 à 10 cm vers 1 000 m et 15 à 20 cm au-dessus de 1 600 m. Arrêt le soir.",
+        "Mercredi et jeudi, temps sec et nettement plus froid, autour de −7 °C au lever du jour jeudi en vallée. Quelques nuages possibles sur le nord du département entre jeudi après-midi et Noël au matin, sinon soleil de saison. Confiance plutôt bonne jusqu'à mercredi, moyenne puis faible ensuite.",
+        "Vigilance jaune avalanches à partir de la mi-journée ce dimanche et toute la journée de lundi."
       ],
       "jours": {
-        "2026-12-19": "Gris avec quelques flocons, pluie sous 1 300 m. Neige le soir puis dans la nuit jusque vers 1 000 m, environ 20 cm vers 2 000 m au matin. Vigilance jaune avalanches.",
-        "2026-12-20": "Belles éclaircies le matin, averses l'après-midi, neige dès 1 100 m puis vers 900 m la nuit. Vigilance jaune avalanches.",
-        "2026-12-21": "Quelques flocons dès 900 m le matin, éclaircies l'après-midi. Froid.",
-        "2026-12-22": "Journée neigeuse, flocons jusque vers 500 m le matin.",
-        "2026-12-23": "Plus calme et froid, gelée marquée le matin.",
-        "2026-12-24": "Temps calme et froid, autour de −7 °C au petit matin en vallée. Confiance moyenne.",
-        "2026-12-25": "Un peu moins froid l'après-midi, tendance encore incertaine.",
+        "2026-12-20": "Éclaircies le matin, averses l'après-midi, neige dès 1 100 m puis vers 900 m la nuit. Vigilance jaune avalanches.",
+        "2026-12-21": "Neige durable dès 900–1 100 m le matin, arrêt en fin de journée. Vigilance jaune avalanches.",
+        "2026-12-22": "Journée neigeuse, flocons jusque vers 500–800 m, 15 à 20 cm au-dessus de 1 600 m.",
+        "2026-12-23": "Retour au sec, plus froid, gelée marquée le matin.",
+        "2026-12-24": "Froid sec, autour de −7 °C au petit matin en vallée, quelques nuages possibles l'après-midi au nord.",
+        "2026-12-25": "Noël plutôt ensoleillé, un peu moins froid l'après-midi. Confiance moyenne.",
         "2026-12-26": "Retour d'un temps froid, tendance incertaine."
       }
     },
@@ -103,12 +101,11 @@
         "En montagne, le redoux fait remonter la limite pluie-neige de 1 200–1 400 m vers 1 800–2 000 m dans l'après-midi. Le Mercantour reçoit tout de même 15 à 30 cm de neige fraîche, jusqu'à 40–50 cm sur les secteurs les plus exposés de la Vésubie et de la Roya. Risque d'avalanche marqué au-dessus de 2 000 m, et routes des stations enneigées.",
         "La houle de sud-ouest se lève le soir : 1,5 à 2 m entre Toulon et Hyères, plus de 2 m au large des îles. Rafales de 35 à 55 km/h sur le littoral varois, 60 à 70 km/h sur les caps et les îles, jusqu'à 70–90 km/h sur les crêtes du Mercantour.",
         "Dimanche, la perturbation s'évacue le matin et les éclaircies reviennent l'après-midi ; neige vers 1 300–1 500 m, vent de nord-ouest qui se lève dans le Var. Lundi, soleil et temps sec, mistral à 30–50 km/h dans le Var. Mardi, nouvelle dégradation et neige possible jusque vers 700–900 m. Les 24 et 25, retour probable d'un temps sec et frais, à confirmer.",
-        "Vigilance jaune samedi : pluie-inondation et avalanches dans les Alpes-Maritimes, vagues-submersion dans le Var. Dimanche, vagues-submersion dans les deux départements, plus pluie-inondation et avalanches dans les Alpes-Maritimes."
+        "Vigilance jaune ce dimanche : avalanches dans les Alpes-Maritimes, maintenue lundi, et vagues-submersion jusqu'au milieu d'après-midi. Dans le Var, vigilance jaune orages en début d'après-midi et vagues-submersion jusqu'à midi, puis plus rien lundi."
       ],
       "jours": {
-        "2026-12-19": "Matinée ensoleillée, pluie dès la mi-journée, soutenue le soir sur les reliefs (30 à 50 mm, jusqu'à 70 mm). 15 à 30 cm de neige dans le Mercantour. Vigilance jaune pluie-inondation et avalanches (06), vagues-submersion (83).",
-        "2026-12-20": "Fin des pluies le matin, éclaircies l'après-midi, neige vers 1 300–1 500 m, refroidissement le soir. Vigilance jaune vagues-submersion (06, 83), pluie-inondation et avalanches (06).",
-        "2026-12-21": "Soleil et temps sec, matinée froide. Mistral à 30–50 km/h dans le Var.",
+        "2026-12-20": "Fin des pluies le matin après une nuit très orageuse, éclaircies l'après-midi, neige vers 1 300–1 500 m, refroidissement le soir. Vigilance jaune avalanches et vagues-submersion (06), orages et vagues-submersion en début de journée (83).",
+        "2026-12-21": "Soleil et temps sec, matinée froide. Mistral à 30–50 km/h dans le Var. Vigilance jaune avalanches (06).",
         "2026-12-22": "Retour des pluies, neige possible jusque vers 700–900 m. Plus froid.",
         "2026-12-23": "Dernières précipitations le matin, quelques flocons sur le Mercantour.",
         "2026-12-24": "Temps sec avec de belles éclaircies, gelées dans l'intérieur. À confirmer.",
