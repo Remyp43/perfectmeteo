@@ -1,24 +1,29 @@
 {
-  "maj": "2026-12-20T12:35:00+01:00",
+  "maj": "2026-12-20T19:57:00+01:00",
   "avis": [
     {
       "deps": [
         "43"
       ],
-      "publie": "2026-12-17T20:00:00+01:00",
-      "titre": "Deux coups de vent, un front froid sans conséquence, Noël encore indécis",
+      "publie": "2026-12-20T19:57:00+01:00",
+      "titre": "Courte parenthèse hivernale réservée aux reliefs jusqu'à mardi, puis anticyclone doux pour Noël",
       "points": [
-        "Vendredi, le front froid passe affaibli : peu de pluie après la matinée. Un saupoudrage n'est pas exclu le soir, mais seulement au-dessus de 1 400 m environ, donc pas sur le plateau.",
-        "Samedi, second coup de vent de sud de 8 h jusqu'à 1 h du matin, aussi fort que le premier. Les crêtes et plateaux de l'est du département sont les plus exposés, avec des pointes au-dessus de ce qu'affichent les modèles.",
-        "Samedi soir et dans la nuit, le refroidissement rend probable un premier saupoudrage sur les reliefs.",
-        "Dimanche à mardi, l'air froid donne des averses et giboulées dès la moyenne altitude. Les détails restent à confirmer.",
-        "Pour Noël, une chance sur deux d'avoir du froid : les modèles changent d'avis d'un calcul à l'autre, rien de fiable avant ce week-end."
+        "Ce dimanche matin, une fine couche de neige dès 1 200–1 250 m, avec quelques centimètres sur le massif du Mézenc, qui se tasse en journée. Ce soir et cette nuit, les précipitations restent surtout bloquées sur le Cantal, puis le vent tourne au nord-ouest : nouvelles petites pellicules de neige dès 1 100–1 150 m sur les reliefs.",
+        "Lundi, averses très rares et faibles, limite pluie-neige vers 1 100 m le matin et 1 200 m l'après-midi ; seul le Mézenc peut gagner 3 à 4 cm au-dessus de 1 200–1 300 m. Dans la nuit de lundi à mardi, un front chaud apporte de la neige en altitude, puis un bref redoux fait remonter la limite vers 1 200 m avant qu'elle ne redescende avec des précipitations de plus en plus faibles.",
+        "Mardi matin, prudence sur les routes secondaires : chaussées glissantes possibles dès 900 m avec l'isotherme 0 °C vers 900–1 000 m. Fin des précipitations mardi soir. Bilan de l'épisode : quelques centimètres entre 1 100 et 1 200 m, 5 à 10 cm de neige lourde entre 1 200 et 1 500 m.",
+        "Mercredi, ciel dégagé et gelées presque partout au lever du jour, puis grand soleil. Dès jeudi après-midi, l'anticyclone se renforce et l'air doux arrive en altitude : Noël sans neige sur la quasi-totalité du département, seuls les plus hauts sommets restant blancs.",
+        "Du 25 au 28, temps anticyclonique doux en altitude (jusqu'à +9 à +10 °C vers 1 300 m, +6 à +7 °C dans les bassins), mais nuages bas et grisaille tenace possibles jusqu'aux plateaux. Gelées faibles, fonte nette de la neige. Tendance anticyclonique probable pour le Nouvel An, sans certitude à cette échéance."
       ],
       "jours": {
-        "2026-12-20": "Bascule dans l'air froid : averses ou giboulées dès la moyenne altitude.",
-        "2026-12-21": "Air froid, giboulées possibles, à confirmer.",
-        "2026-12-22": "Toujours froid, scénario encore incertain.",
-        "2026-12-25": "Trop tôt pour choisir entre retour de la douceur et maintien du froid."
+        "2026-12-20": "Fine couche de neige dès 1 200 m le matin, qui se tasse. Ce soir et cette nuit, nouvelles pellicules dès 1 100–1 150 m sur les reliefs.",
+        "2026-12-21": "Averses rares et faibles, pluie-neige vers 1 100 puis 1 200 m. 3 à 4 cm possibles sur le Mézenc. Neige en altitude la nuit.",
+        "2026-12-22": "Chaussées glissantes possibles dès 900 m le matin. Faibles précipitations qui cessent le soir. Au total 5 à 10 cm entre 1 200 et 1 500 m.",
+        "2026-12-23": "Gelées quasi générales le matin, puis grand soleil.",
+        "2026-12-24": "Anticyclone, soleil et radoucissement en altitude l'après-midi.",
+        "2026-12-25": "Noël doux et sans neige sauf sur les plus hauts sommets ; grisaille possible en vallée.",
+        "2026-12-26": "Douceur en altitude, nuages bas possibles jusqu'aux plateaux, fonte de la neige.",
+        "2026-12-27": "Temps anticyclonique doux, grisaille tenace possible sous l'inversion.",
+        "2026-12-28": "Toujours doux en altitude, gelées faibles."
       }
     },
     {
