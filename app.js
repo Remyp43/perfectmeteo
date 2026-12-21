@@ -94,7 +94,7 @@ async function load(force) {
   renderFavs();
   $('title').textContent = place.nom; $('lede').textContent = 'Interrogation des modèles…';
   const key = 'mc-cache-' + place.code, cached = store.get(key, null);
-  if (cached && !force && Date.now() - cached.t < 30 * 60e3) { lastData = cached; build(cached); return }
+  if (cached && !force && Date.now() - cached.t < 30 * 60e3 && dayOf(cached.t) === today()) { lastData = cached; build(cached); return }
   try {
     const base = `https://api.open-meteo.com/v1/forecast?latitude=${place.lat}&longitude=${place.lon}&timezone=Europe%2FParis`;
     const [multi, cur] = await Promise.all([
@@ -113,9 +113,13 @@ async function load(force) {
 /* ---------- Consensus ---------- */
 const med = a => { const s = [...a].sort((x, y) => x - y), n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null };
 function series(daily, v, m) { return daily[`${v}_${m}`] || (MODELS.length === 1 ? daily[v] : null) }
+// Date du jour à Paris (AAAA-MM-JJ), pour basculer automatiquement à minuit
+const dayOf = t => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+const today = () => dayOf(Date.now());
 function compute(multi) {
-  const d = multi.daily, out = [];
+  const d = multi.daily, out = [], t0 = today();
   for (let i = 0; i < d.time.length; i++) {
+    if (d.time[i] < t0) continue; // jours passés : jamais affichés, même depuis le cache
     const per = MODELS.map(m => {
       const g = v => { const s = series(d, v, m.id); return s ? s[i] : null };
       return { m, tx: g('temperature_2m_max'), tn: g('temperature_2m_min'), p: g('precipitation_sum'), s: g('snowfall_sum'), g: g('wind_gusts_10m_max'), w: g('weather_code') };
@@ -137,7 +141,8 @@ function compute(multi) {
     if (day.sn >= 0.5 && !['snow', 'mix', 'storm'].includes(t)) t = day.rm > day.sn * 0.8 ? 'mix' : 'snow';
     if (['cloud', 'part', 'sun'].includes(t) && day.g >= 65) t = 'wind';
     day.t = t;
-    let c = i <= 2 ? 3 : i <= 5 ? 2 : 1;
+    const k = out.length; // rang à partir d'aujourd'hui
+    let c = k <= 2 ? 3 : k <= 5 ? 2 : 1;
     if (per.length < 3) c = Math.min(c, 1);
     if (txs.length > 1 && Math.max(...txs) - Math.min(...txs) > 5) c--;
     if (ps.length > 1 && ps[ps.length - 1] >= 8 && ps[ps.length - 1] > 2.5 * Math.max(ps[0], 2)) c--;
@@ -269,7 +274,18 @@ const ro = new ResizeObserver(draw); ro.observe(svg);
 
 
 /* ---------- Démarrage ---------- */
-fetch('bulletins.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { BULL = j; if (D.length) renderBulletins() }).catch(() => {});
+function loadBulletins() { fetch('bulletins.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { BULL = j; if (D.length) renderBulletins() }).catch(() => {}) }
+loadBulletins();
 load();
+// Changement de jour : à minuit (heure de Paris), et au retour sur l'appli si la date a changé
+let shownDay = today();
+function rollover() {
+  if (today() === shownDay) return;
+  shownDay = today(); sel = 0;
+  if (lastData) build(lastData); // retire tout de suite la veille, sans attendre le réseau
+  loadBulletins(); load(true);
+}
+setInterval(rollover, 60e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { rollover(); if (lastData && Date.now() - lastData.t > 30 * 60e3) { loadBulletins(); load() } } });
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
