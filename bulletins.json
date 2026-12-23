@@ -1,47 +1,50 @@
 {
-  "maj": "2026-12-22T19:40:00+01:00",
+  "maj": "2026-12-23T18:10:00+01:00",
   "avis": [
     {
       "deps": [
         "43"
       ],
-      "publie": "2026-12-21T16:06:00+01:00",
-      "titre": "Neige en altitude jusqu'à mardi soir, puis anticyclone et douceur pour Noël",
+      "publie": "2026-12-23T18:10:00+01:00",
+      "titre": "Noël ensoleillé puis douceur exceptionnelle samedi, avant un retour au normal dimanche",
       "points": [
-        "Ce lundi matin, une fine couche dès 1 050 m environ et 3 à 4 cm vers Les Estables ; routes d'altitude délicates jusqu'en fin de matinée, le reste du département restant épargné. En journée, accalmie : seules quelques averses de neige accrochent encore les reliefs au-dessus de 1 150 m, avec 1 à 3 cm de plus, jusqu'à 3 à 4 cm vers Les Estables (4 à 6 cm au total depuis samedi soir).",
-        "Cette nuit, une perturbation passe : quelques pluies, limite pluie-neige vers 900 m puis brièvement vers 1 200 m, avant le retour d'averses de neige dès 1 000 m en fin de nuit. La couche s'épaissit dès 1 100 m.",
-        "Mardi, air froid et averses, plus discrètes à l'ouest (val d'Allier) sauf sur la Margeride. Neige dès 1 000 m mais qui ne tient pas sous 1 100 m ; 8 à 15 cm entre Les Estables et 1 500 m, autour de 18 cm sur les sommets au-dessus de 1 600 m. Routes d'altitude glissantes dès 1 100 m en journée, puis au-dessus de 800 m la nuit avec le gel.",
-        "Mercredi, temps froid, gris ou brumeux dans les bassins et vallées, plus ensoleillé sur les hauteurs, et fin des derniers flocons le soir. Jeudi 24 et Noël, anticyclone : sec, brouillards et nuages bas tenaces dans les vallées, ciel lumineux et radoucissement au-dessus de 900–1 000 m. Noël frais le matin puis doux, la neige d'altitude commençant à fondre.",
-        "Samedi 26, toujours sec et doux, jusqu'à plus de 10 °C possible vers Les Estables. Dès dimanche 27, les modèles divergent fortement, avec un possible front froid suivi d'un refroidissement ; aucune tendance fiable pour le Nouvel An."
+        "Le froid du début de semaine laisse la place dès jeudi à un air d'origine subtropicale sous un puissant anticyclone. Fait notable : les sommets deviennent aussi doux, voire plus doux, que les bassins, où l'humidité reste prisonnière sous l'inversion.",
+        "Noël : soleil franc sur les hauteurs dès le matin, gelée blanche ou grisaille dans les fonds de vallée qui se dissipe en journée. Pas de gel en altitude : 3 / 7 °C aux Estables, 0 / 8 °C à Yssingeaux, −1 / 8 °C au Puy, −2 / 9 °C dans les basses vallées.",
+        "Samedi 26, pic de douceur avec 10 à 12 °C au-dessus des normales en altitude : 6 / 14–15 °C aux Estables, 1 / 11–12 °C au Puy, 0 / 12–13 °C dans les vallées de l'Allier et de la Loire. Les records mensuels de chaleur en altitude pourraient être approchés. La neige récente va fondre rapidement.",
+        "Dimanche 27, un front froid affaibli fait tourner le vent au nord-ouest : une dizaine de degrés de moins en altitude, soit des valeurs simplement normales pour la saison. Lundi 28 et mardi 29, l'anticyclone revient avec un temps calme et encore assez doux.",
+        "Tendance pour le Nouvel An : un flux de nord-ouest plus frais pourrait s'installer à partir du 30, avec un risque de neige brève sur les reliefs, puis un retour d'un temps plus changeant vers le 2 ou 3 janvier. Aucune vague de froid durable en vue ; confiance moyenne à cette échéance."
       ],
       "jours": {
-        "2026-12-22": "Averses, neige dès 1 000 m, 8 à 15 cm entre Les Estables et 1 500 m. Routes glissantes dès 1 100 m, puis au-dessus de 800 m la nuit. 4 °C au Puy.",
-        "2026-12-23": "Gris ou brumeux en vallée, soleil sur les hauteurs, derniers flocons. −3 / 0 °C aux Estables, 1 / 5 °C au Puy.",
-        "2026-12-24": "Anticyclone : brumes en vallée, ciel lumineux et radoucissement au-dessus de 900–1 000 m. −2 / 4 °C aux Estables, 2 / 7 °C au Puy.",
-        "2026-12-25": "Noël frais le matin puis sec et doux, sans neige sauf en altitude. 2 / 7 °C au Puy.",
-        "2026-12-26": "Sec et doux, plus de 10 °C possible aux Estables.",
-        "2026-12-27": "Possible front froid puis refroidissement, scénario très incertain."
+        "2026-12-23": "Gris en vallée, plus lumineux en altitude, encore froid.",
+        "2026-12-24": "Début du radoucissement sous l'anticyclone, brumes tenaces dans les bassins.",
+        "2026-12-25": "Grand soleil en altitude, grisaille matinale en vallée. 3 / 7 °C aux Estables, −1 / 8 °C au Puy.",
+        "2026-12-26": "Douceur exceptionnelle et ciel limpide : 6 / 14–15 °C aux Estables, 1 / 11–12 °C au Puy.",
+        "2026-12-27": "Passage d'un front froid affaibli, environ 10 °C de moins en altitude, retour à des valeurs de saison.",
+        "2026-12-28": "Retour de l'anticyclone, calme et assez doux.",
+        "2026-12-29": "Toujours calme et assez doux pour la saison.",
+        "2026-12-30": "Tendance : air plus frais par le nord-ouest, possible neige brève sur les reliefs. À confirmer."
       }
     },
     {
       "deps": [
         "38"
       ],
-      "publie": "2026-12-21T16:06:00+01:00",
-      "titre": "Encore de la neige jusqu'à mardi soir dès la moyenne montagne, puis Noël au soleil",
+      "publie": "2026-12-23T18:10:00+01:00",
+      "titre": "Retour au sec, puis soleil et douceur remarquable pour Noël",
       "points": [
-        "Ce lundi matin, la limite pluie-neige est descendue vers 700 m, avec quelques centimètres vers 1 000 m dans le Vercors et une belle couche fraîche vers 1 200 m en Chartreuse. Les précipitations faiblissent l'après-midi (bruine jusque vers 900–1 100 m), avec quelques trouées en fin de journée en basses vallées et en Oisans, puis temps sec le soir.",
-        "De dimanche soir à lundi soir : 10 à 15 cm vers 1 200 m, jusqu'à 15–20 cm sur les massifs autour de Grenoble ; 20 à 25 cm vers 1 600 m en Préalpes, 25 à 30 cm au cœur de la Chartreuse ; 15 à 25 cm au-dessus de 2 000 m, jusqu'à 30–35 cm en Belledonne.",
-        "Mardi, ciel couvert et retour de la neige avant l'aube dès 500–700 m en plaine et sur les Préalpes, puis faibles chutes dès 700–900 m l'après-midi, avant le retour au sec le soir. En plus : 5 à 10 cm vers 1 000 m, jusqu'à 15 cm dans le nord du Vercors et en Chartreuse, 15 à 20 cm vers 1 500 m autour de Grenoble.",
-        "Mercredi, éclaircies avec des nuages tenaces le long des Préalpes et un vent de nord sensible près de la vallée du Rhône. Jeudi 24, sec et ensoleillé, grisaille souvent tenace le matin dans le Nord-Isère. Noël et samedi, sec et souvent ensoleillé ; temps plus mitigé ensuite. Confiance assez bonne jusqu'à jeudi, moyenne au-delà.",
-        "Vigilance jaune neige-verglas et avalanches ce mardi ; la vigilance jaune avalanches est maintenue mercredi 23."
+        "Ce mercredi, le temps redevient sec mais les nuages de moyenne et haute altitude traînent autour des massifs ; le ciel est plus dégagé vers l'Oisans. Plaine : 1 à 5 °C au matin, 5 à 9 °C l'après-midi ; vers 1 500 m, de −6 à +2 °C. Isotherme 0 °C vers 1 400 m, petit vent de nord.",
+        "Jeudi 24, ciel peu nuageux et ensoleillé. Plaine : −1 à 2 °C au lever, 6 à 11 °C l'après-midi ; 3 à 7 °C vers 1 500 m. L'isotherme 0 °C grimpe vers 2 500 m.",
+        "Noël, toujours ensoleillé avec une douceur inhabituelle l'après-midi : 9 à 13 °C en plaine, 4 à 9 °C vers 1 500 m, isotherme 0 °C vers 3 500 m. Samedi 26, très ensoleillé et toujours très doux (11 à 13 °C en plaine), sauf sous la grisaille du Nord-Isère.",
+        "Dimanche 27, nuages venus du nord et baisse des températures, avant un retour rapide du soleil lundi 28, puis temps peu nuageux. Confiance assez bonne jusqu'à samedi, moyenne ensuite.",
+        "Vigilance jaune avalanches ce mercredi soir et toute la journée de jeudi 24 : prudence hors des pistes balisées après les chutes de neige du début de semaine."
       ],
       "jours": {
-        "2026-12-22": "Neige dès 500–700 m avant l'aube, puis faibles chutes dès 700–900 m, sec le soir. Vigilance jaune neige-verglas et avalanches.",
-        "2026-12-23": "Éclaircies, nuages tenaces le long des Préalpes, vent de nord près du Rhône. Vigilance jaune avalanches.",
-        "2026-12-24": "Sec et ensoleillé, grisaille matinale dans le Nord-Isère. 7 à 11 °C en plaine.",
-        "2026-12-25": "Noël sec et souvent ensoleillé.",
-        "2026-12-26": "Sec et souvent ensoleillé, confiance moyenne."
+        "2026-12-23": "Sec mais nuages tenaces autour des reliefs. 5 à 9 °C en plaine. Vigilance jaune avalanches.",
+        "2026-12-24": "Ensoleillé, 6 à 11 °C en plaine, isotherme 0 °C vers 2 500 m. Vigilance jaune avalanches.",
+        "2026-12-25": "Soleil et douceur inhabituelle : 9 à 13 °C en plaine, isotherme 0 °C vers 3 500 m.",
+        "2026-12-26": "Très ensoleillé et très doux, 11 à 13 °C en plaine, grisaille en Nord-Isère.",
+        "2026-12-27": "Plus nuageux par le nord, températures en baisse.",
+        "2026-12-28": "Le soleil revient vite. Confiance moyenne."
       }
     },
     {
@@ -49,43 +52,46 @@
         "73",
         "05"
       ],
-      "publie": "2026-12-21T16:06:00+01:00",
-      "titre": "Neige jusqu'à mardi, vallées internes moins servies, Noël sec et ensoleillé",
+      "publie": "2026-12-23T18:10:00+01:00",
+      "titre": "Sec après la neige, puis Noël au soleil avec une douceur hors saison",
       "points": [
-        "Ce lundi, la neige de la nuit (vers 800–1 000 m) continue le matin, plus faible dans les hautes vallées internes, puis devient éparse l'après-midi avec de la bruine jusque vers 900–1 100 m. Quelques trouées en fin de journée de l'Oisans à la Haute-Maurienne, temps sec le soir.",
-        "De dimanche soir à lundi soir, vers 1 200 m : 1 à 3 cm en Maurienne, 3 à 5 cm en Vanoise et Haute-Tarentaise, 10 à 15 cm ailleurs. Vers 1 600 m : 5 à 10 cm du Galibier à la Haute-Maurienne, 10 à 20 cm jusqu'à la Vanoise, 20 à 25 cm dans les Préalpes. Au-dessus de 2 000 m, 10 à 15 cm du Galibier à la Haute-Maurienne, 15 à 25 cm ailleurs, jusqu'à 30–35 cm dans les Bauges.",
-        "Mardi, la neige reprend avant l'aube sur les Préalpes dès 500–700 m, puis vers 600–800 m à l'est, en faiblissant vite vers les hautes vallées internes ; retour au sec le soir. En plus : 2 à 5 cm vers 1 000 m dans les vallées internes, 5 à 10 cm en Préalpes ; au-dessus de 2 000 m, 10 cm à l'est (Maurienne, Haute-Tarentaise) à 25 cm à l'ouest (Bauges).",
-        "Mercredi, amélioration avec des nuages tenaces autour des reliefs le matin. Jeudi 24 à samedi 26, temps sec et souvent ensoleillé, quelques nuages venus du nord possibles à Noël. Temps plus mitigé ensuite. Confiance assez bonne jusqu'à jeudi, moyenne au-delà.",
-        "Vigilance jaune neige-verglas et avalanches ce mardi ; la vigilance jaune avalanches est maintenue mercredi 23."
+        "Ce mercredi, fin des chutes de neige mais le soleil reste timide : des bancs nuageux d'altitude s'accrochent aux massifs, plus clairsemés du Galibier à la Haute-Maurienne. Vers 1 500 m, −6 / −3 °C au matin et −2 / +2 °C l'après-midi ; isotherme 0 °C vers 1 400 m.",
+        "Jeudi 24, temps ensoleillé, avec par moments des nuages assez élevés venus du nord vers la Vanoise. Vers 1 500 m, 3 à 7 °C l'après-midi ; isotherme 0 °C en hausse vers 2 500 m.",
+        "Noël, ensoleillé et anormalement doux l'après-midi, avec des voiles qui peuvent ternir le ciel en Vanoise. Vers 1 500 m, 4 à 9 °C l'après-midi et à peine de gel au matin ; isotherme 0 °C vers 3 500 m. Samedi 26, toujours très ensoleillé et très doux.",
+        "Dimanche 27, nuages par le nord, un peu de neige possible sur les reliefs les plus au nord et baisse des températures. Le soleil revient vite lundi 28. Confiance assez bonne jusqu'à samedi, moyenne ensuite.",
+        "Vigilance jaune avalanches ce mercredi soir et toute la journée de jeudi 24 : prudence hors des pistes balisées après les chutes de neige du début de semaine."
       ],
       "jours": {
-        "2026-12-22": "Neige dès 500–800 m, faible en hautes vallées internes, jusqu'à 25 cm en altitude à l'ouest. Vigilance jaune neige-verglas et avalanches.",
-        "2026-12-23": "Amélioration, nuages tenaces autour des reliefs le matin. Vigilance jaune avalanches.",
-        "2026-12-24": "Sec et bien ensoleillé, quelques nuages élevés.",
-        "2026-12-25": "Noël sec et souvent ensoleillé.",
-        "2026-12-26": "Sec et ensoleillé, confiance moyenne."
+        "2026-12-23": "Sec, nuages d'altitude tenaces autour des massifs. Vigilance jaune avalanches.",
+        "2026-12-24": "Ensoleillé, 3 à 7 °C vers 1 500 m l'après-midi. Vigilance jaune avalanches.",
+        "2026-12-25": "Noël ensoleillé et très doux, isotherme 0 °C vers 3 500 m.",
+        "2026-12-26": "Très ensoleillé et toujours très doux.",
+        "2026-12-27": "Nuages par le nord, un peu de neige possible sur les reliefs septentrionaux, plus frais.",
+        "2026-12-28": "Retour rapide du soleil. Confiance moyenne."
       }
     },
     {
       "deps": [
         "74"
       ],
-      "publie": "2026-12-21T16:06:00+01:00",
-      "titre": "Encore de la neige jusqu'à mardi, puis temps sec et froid le matin jusqu'à Noël",
+      "publie": "2026-12-23T18:10:00+01:00",
+      "titre": "Voiles d'altitude et vent fort sur les sommets, puis Noël doux et ensoleillé",
       "points": [
-        "Ce lundi, ciel couvert et neige faible, intermittente l'après-midi, avec quelques centimètres en altitude seulement ; temps sec le soir. De dimanche soir à lundi soir : 10 à 15 cm vers 1 200 m, 10 à 20 cm vers 1 600 m autour du Mont-Blanc, 20 à 25 cm dans les Préalpes (Aravis, Bornes), 15 à 25 cm au-dessus de 2 000 m.",
-        "Mardi, retour de la neige avant l'aube, dès 500–700 m à l'ouest puis vers 600–800 m dans les vallées, plus faible autour du Mont-Blanc avec 2 à 5 cm vers 2 000 m. Retour au sec le soir, grisaille en fond de vallée mais beau en altitude la nuit. En plus : 5 à 10 cm vers 1 000 m en Préalpes, 10 à 25 cm au-dessus de 2 000 m.",
-        "Mercredi, éclaircies avec des nuages tenaces autour des reliefs le matin, gelée en vallée (−4 °C au matin, 2 °C l'après-midi). Jeudi 24, sec et bien ensoleillé, −5 °C au lever du jour en vallée.",
-        "Noël et samedi, sec et souvent ensoleillé, avec quelques nuages venus du nord qui peuvent accrocher le Mont-Blanc vendredi ; −4 °C le matin, 4 à 5 °C l'après-midi en vallée. Temps plus mitigé ensuite. Confiance assez bonne jusqu'à jeudi, faible au-delà.",
-        "Vigilance jaune neige-verglas et avalanches ce mardi ; la vigilance jaune avalanches est maintenue mercredi 23."
+        "Ce mercredi, temps sec sous un ciel voilé, quelques nuages en moyenne montagne le matin. Autour du Mont-Blanc, −3 °C au matin et 2 °C l'après-midi vers 1 000 m ; vent de nord soutenu vers 4 000 m, jusqu'à 80 km/h. Nuages de plus en plus présents en fin de nuit, le sommet du Mont-Blanc se coiffe.",
+        "Jeudi 24, voilé puis plus nuageux l'après-midi, avec des débordements par le nord. Vers 1 000 m, −3 °C au lever et 6 °C l'après-midi ; vers 2 000 m, jusqu'à 4 °C. Vent violent de nord-ouest en haute montagne, autour de 110 km/h vers 4 000 m.",
+        "Noël et samedi 26, ensoleillé et nettement plus doux que la normale, quelques nuages élevés surtout sur le Chablais. 9 à 13 °C l'après-midi en plaine, environ −1 / 7 °C en vallée de Chamonix ; isotherme 0 °C vers 3 500 m.",
+        "Dimanche 27, nuages venus du nord avec un peu de neige possible sur les reliefs, limite vers 900 m, et baisse des températures (2 °C l'après-midi en vallée). Le soleil revient lundi 28, puis temps calme et frais jusqu'au 30. Confiance assez bonne jusqu'à samedi, moyenne à faible ensuite.",
+        "Vigilance jaune avalanches ce mercredi soir et toute la journée de jeudi 24 : prudence hors des pistes balisées après les chutes de neige du début de semaine."
       ],
       "jours": {
-        "2026-12-22": "Neige dès 500–800 m, faible autour du Mont-Blanc, puis grisaille en vallée et beau en altitude la nuit. Vigilance jaune neige-verglas et avalanches.",
-        "2026-12-23": "Brouillard en moyenne montagne le matin, éclaircies l'après-midi, nuages accrochés au relief, vent fort vers 4 000 m. Vigilance jaune avalanches.",
-        "2026-12-24": "Sec et ensoleillé, −4 °C au matin, 4 °C l'après-midi en vallée.",
-        "2026-12-25": "Noël sec et souvent ensoleillé, −5 °C au matin, 5 °C l'après-midi en vallée.",
-        "2026-12-26": "Sec et plus doux, −2 °C au matin, jusqu'à 8 °C l'après-midi en vallée. Confiance faible.",
-        "2026-12-27": "Temps plus mitigé, tendance incertaine."
+        "2026-12-23": "Sec et voilé, −3 / 2 °C vers 1 000 m, vent fort de nord en haute montagne. Vigilance jaune avalanches.",
+        "2026-12-24": "Voilé puis plus nuageux, −3 / 6 °C vers 1 000 m, vent violent vers 4 000 m. Vigilance jaune avalanches.",
+        "2026-12-25": "Noël ensoleillé et doux, −1 / 7 °C en vallée de Chamonix, quelques voiles sur le Chablais.",
+        "2026-12-26": "Ensoleillé et très doux, −2 / 7 °C en vallée de Chamonix.",
+        "2026-12-27": "Nuageux par le nord, un peu de neige possible dès 900 m, plus frais.",
+        "2026-12-28": "Retour du soleil, −3 / 4 °C en vallée. Confiance moyenne.",
+        "2026-12-29": "Calme et frais, −2 / 4 °C en vallée. Confiance faible.",
+        "2026-12-30": "Calme et frais, −2 / 4 °C en vallée. Confiance faible."
       }
     },
     {
@@ -93,22 +99,21 @@
         "06",
         "83"
       ],
-      "publie": "2026-12-21T16:06:00+01:00",
-      "titre": "Soleil et mistral ce lundi, nouvelle perturbation mardi, Noël sec et doux",
+      "publie": "2026-12-23T18:10:00+01:00",
+      "titre": "Retour du soleil et fêtes au sec, jusqu'à 17–18 °C sur le littoral",
       "points": [
-        "Ce lundi, temps sec et éclaircies dominantes. Dans les Alpes-Maritimes, vent de nord-ouest jusqu'à 30–50 km/h entre Cannes et Antibes et 40–60 km/h sur les plateaux des Préalpes en début de journée, puis faiblissant. Dans le Var, mistral jusqu'à 45–65 km/h entre la basse vallée de l'Argens et le golfe de Saint-Tropez, 50 à 70 km/h sur les caps et îles de l'ouest l'après-midi ; mer forte au large de Toulon et des îles d'Hyères (2,3 à 3,2 m).",
-        "Après la neige de dimanche, l'enneigement du Mercantour est proche de la normale, autour de 48 cm à Isola 2000. Risque d'avalanche marqué (3 sur 5) au-dessus de 2 400 m, avec des plaques à vent en Haute-Tinée. Nuit de lundi à mardi froide, −9 à −6 °C vers 2 000 m.",
-        "Mardi, retour de la pluie, soutenue le matin dans le Var puis gagnant les Alpes-Maritimes ; accalmies l'après-midi, surtout dans l'ouest varois, avant de nouvelles pluies par l'est jusqu'au soir sur les Alpes-Maritimes et l'est du Var. Neige dès 1 000–1 300 m, ponctuellement 800–1 000 m. Refroidissement sensible.",
-        "Mercredi, amélioration avec de belles éclaircies et un temps sec. Jeudi 24 et Noël, anticyclone : sec malgré des voiles nuageux, mistral possible dans l'ouest du Var la nuit de jeudi à vendredi. Redoux en montagne pour Noël, jusqu'à 16–18 °C sur le littoral. Samedi encore sec et doux, possible instabilité et refroidissement sur les reliefs dimanche.",
-        "Vigilance jaune avalanches dans les Alpes-Maritimes ce mardi, maintenue mercredi 23. Aucune vigilance dans le Var."
+        "Ce mercredi, le soleil s'impose après l'épisode pluvieux de mardi. Dans le Var, brumes matinales dans l'intérieur et voiles en journée, vent de nord à nord-ouest assez sensible le matin sur le littoral exposé puis en baisse. Dans les Alpes-Maritimes, les derniers nuages se dissipent et le ciel se dégage du littoral au Mercantour, vent faible.",
+        "Matinée fraîche avec des gelées par endroits dans l'intérieur, plus répandues en montagne. L'après-midi, 10 à 14 °C dans l'arrière-pays et 14 à 16 °C sur le littoral.",
+        "Jeudi 24 et Noël, l'anticyclone se renforce : temps sec et généreusement ensoleillé malgré quelques nuages élevés, vent en baisse. Les maximales montent encore, 14 à 17 °C sur le littoral et en plaine, ponctuellement 18 °C vendredi, après des matinées fraîches dans les terres.",
+        "Samedi 26, conditions encore anticycloniques, puis affaiblissement progressif des hautes pressions. Un retour de perturbations et une baisse des températures sont possibles entre le 29 et le 31, à confirmer vu l'échéance.",
+        "Vigilance jaune avalanches dans les Alpes-Maritimes ce mercredi soir et jeudi 24. Aucune vigilance dans le Var."
       ],
       "jours": {
-        "2026-12-22": "Pluie soutenue le matin dans le Var puis dans les Alpes-Maritimes, neige dès 1 000–1 300 m, plus froid. Vigilance jaune avalanches (06).",
-        "2026-12-23": "Belles éclaircies, temps sec, radoucissement en journée. Vigilance jaune avalanches (06).",
-        "2026-12-24": "Réveillon au sec malgré des voiles nuageux, vent faible.",
-        "2026-12-25": "Noël sec et lumineux, redoux en montagne, jusqu'à 16–18 °C sur le littoral.",
-        "2026-12-26": "Sec, ensoleillé et doux. À affiner.",
-        "2026-12-27": "Possible instabilité et refroidissement sur les reliefs. À affiner."
+        "2026-12-23": "Retour du soleil, gelées dans l'intérieur au matin, 14 à 16 °C sur le littoral. Vigilance jaune avalanches (06).",
+        "2026-12-24": "Réveillon au sec et ensoleillé, quelques voiles, vent en baisse. Vigilance jaune avalanches (06).",
+        "2026-12-25": "Noël sec et ensoleillé, 14 à 17 °C sur le littoral, localement 18 °C.",
+        "2026-12-26": "Encore sec et doux sous l'anticyclone.",
+        "2026-12-27": "Hautes pressions en léger recul, temps encore calme. Confiance moyenne."
       }
     }
   ]
