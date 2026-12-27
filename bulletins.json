@@ -1,48 +1,51 @@
 {
-  "maj": "2026-12-26T18:10:00+01:00",
+  "maj": "2026-12-27T17:26:00+01:00",
   "avis": [
     {
       "deps": [
         "43"
       ],
-      "publie": "2026-12-26T18:10:00+01:00",
-      "titre": "Pic de douceur ce samedi, temps calme et de saison jusqu'au réveillon, coup de froid passager pour le Nouvel An",
+      "publie": "2026-12-27T17:26:00+01:00",
+      "titre": "Semaine grise mais douce, pluie mercredi soir, jour de l'An plus froid avec des flocons possibles",
       "points": [
-        "Noël a été hors norme dans le Sud-Est, avec plusieurs records mensuels de chaleur tombés ce 25 décembre. En Haute-Loire, l'écart à la normale a surtout touché les hauteurs : vers 1 350 m, une nuit restée entre 4 et 7 °C et environ 4,5 °C au-dessus de la moyenne sur la journée, contre +1 à +2 °C seulement dans les bassins encore gelés au petit matin (−3 °C au Puy, 10 °C l'après-midi ; 13 °C dans la vallée de l'Allier).",
-        "Ce samedi 26 marque le point culminant de l'épisode : l'air subtropical s'étend aux trois quarts est du pays et la douceur franchit un nouveau palier sur les reliefs. Ordre de grandeur attendu : 14 à 15 °C vers 1 350 m, 11 à 12 °C au Puy, 12 à 13 °C dans les vallées de l'Allier et de la Loire. De nouveaux records mensuels sont possibles.",
-        "Dimanche 27, un front froid affaibli ramène des températures de saison, avec une baisse d'une dizaine de degrés en altitude. Ensuite, l'anticyclone revient : temps calme et sans relief particulier jusqu'au réveillon.",
-        "Pour le jour de l'An, un pic de froid assez bref est envisagé, avec un peu de neige possible. Aucune installation durable de l'hiver n'est attendue derrière : confiance moyenne à cette échéance."
+        "Après des fêtes très douces (près de 20 °C samedi dans la vallée de l'Allier), un front froid peu actif a fait baisser les températures ce dimanche, surtout en altitude. Ce soir, un front chaud faible donne quelques flocons dès 1 300 m (léger saupoudrage vers le Mézenc), puis la limite remonte vers 1 500 m et la pluie prend le relais en fin de nuit : 5 à 10 mm sur le Livradois, le Devès et le Mézenc, presque rien ailleurs.",
+        "Lundi 28, ciel souvent chargé et quelques gouttes, limite pluie-neige vers 1 400-1 500 m, toujours doux pour la saison (4/9 °C au Puy, 1/3 °C sur les sommets). Rafales de nord-ouest jusqu'à 60 km/h sur l'est. Mardi 29, temps sec et un peu plus frais l'après-midi (2/6 °C au Puy).",
+        "Mercredi 30, flux de sud et air très doux : c'est le jour le plus chaud de la semaine (jusqu'à 11-12 °C au Puy et dans les vallées), avec un vent de sud qui forcit (rafales de 40 à 70 km/h). Un front froid apporte en soirée et dans la nuit 5 à 10 mm de pluie, un peu plus sur les reliefs, insuffisant pour la sécheresse ; les sommets blanchissent derrière.",
+        "Jeudi 31, plus frais et venteux d'ouest-sud-ouest (40 à 70 km/h), averses éparses, limite pluie-neige vers 800-1 000 m. Vendredi 1er janvier, journée la plus froide (2/4 °C au Puy, −2 °C aux Estables) avec un risque d'averses de neige jusqu'en plaine, peu actives, et un vent de nord-ouest sensible. Une variante moins froide existe.",
+        "Week-end incertain : un peu plus d'une chance sur deux d'un redoux pluvieux dès samedi (limite vers 1 500 m après quelques flocons à l'avant), sinon maintien du froid avec des averses de neige. Aucune vigilance en cours ni prévue demain."
       ],
       "jours": {
-        "2026-12-26": "Point culminant de la douceur, ciel limpide : 14 à 15 °C vers 1 350 m, 11 à 12 °C au Puy. Records possibles.",
-        "2026-12-27": "Front froid affaibli, une dizaine de degrés de moins en altitude, retour à des valeurs de saison.",
-        "2026-12-28": "Retour de l'anticyclone, temps calme et de saison.",
-        "2026-12-29": "Calme et de saison.",
-        "2026-12-30": "Toujours calme jusqu'au réveillon.",
-        "2026-12-31": "Réveillon calme, air plus froid en approche.",
-        "2027-01-01": "Pic de froid passager, un peu de neige possible. Confiance moyenne."
+        "2026-12-27": "Baisse des températures. Ce soir, flocons dès 1 300 m puis pluie faible en fin de nuit, 5 à 10 mm sur les reliefs.",
+        "2026-12-28": "Ciel chargé, quelques gouttes, doux : 4/9 °C au Puy. Rafales de nord-ouest jusqu'à 60 km/h sur l'est.",
+        "2026-12-29": "Sec, un peu plus frais l'après-midi : 2/6 °C au Puy.",
+        "2026-12-30": "Très doux (jusqu'à 11-12 °C), vent de sud fort. Pluie en soirée, 5 à 10 mm.",
+        "2026-12-31": "Plus frais et venteux, averses éparses, neige dès 800 à 1 000 m.",
+        "2027-01-01": "Journée la plus froide, averses de neige possibles jusqu'en plaine, vent de nord-ouest. Confiance moyenne.",
+        "2027-01-02": "Incertain : redoux pluvieux un peu plus probable que la poursuite du froid.",
+        "2027-01-03": "Incertain : redoux pluvieux un peu plus probable que la poursuite du froid."
       }
     },
     {
       "deps": [
         "38"
       ],
-      "publie": "2026-12-26T18:10:00+01:00",
-      "titre": "Dernier jour très doux en montagne, neige modeste dimanche, temps perturbé pour la Saint-Sylvestre",
+      "publie": "2026-12-27T17:26:00+01:00",
+      "titre": "Grisaille tenace à l'ouest en début de semaine, puis épisode neigeux durable à partir du 30 au soir",
       "points": [
-        "Aujourd'hui, ambiance printanière au-dessus de la mer de nuages, surtout sur les pentes sud, tandis que la grisaille garde un air d'automne dans les plaines et vallées de l'ouest. Plaine : 0 à +4 °C le matin, +8 à +12 °C l'après-midi ; vers 1 500 m, +2/+5 °C puis +7/+11 °C. Isotherme 0 °C vers 3 700 m, vent faible de nord.",
-        "Dimanche 27, le ciel se couvre vite par le nord-ouest. Averses fréquentes en matinée sur la plaine, les Préalpes et Belledonne, avec des flocons dès 1 200 à 1 400 m ; le sud du département, vers l'Oisans, reste plus épargné avec des éclaircies dès la fin de matinée. L'après-midi, petites averses éparses limitées aux massifs, neige jusque vers 1 000 à 1 200 m.",
-        "Cumuls modestes : traces à 2 cm vers 1 400 m dans le sud-Isère, 2 à 5 cm ailleurs ; au-dessus de 1 900 m, 1 à 3 cm au sud et 3 à 5 cm sur les massifs du nord. Net rafraîchissement en altitude (−5/−2 °C le matin, +2/+4 °C l'après-midi vers 1 500 m), isotherme 0 °C de 1 800 à 1 400 m, vent modéré de nord-nord-ouest.",
-        "Lundi 28 et mardi 29, nuages bas tenaces à l'ouest du département, soleil largement dominant plus à l'est. Mercredi 30, matinée encore ensoleillée puis ciel qui se charge ; jeudi 31, temps bien perturbé, neigeux en montagne, et suite pluvieuse en plaine. Confiance plutôt bonne.",
-        "Aucune vigilance météo en cours ni prévue pour demain."
+        "Lundi 28, soleil franc en haute montagne et dans les vallées internes, mais nuages bas épais jusqu'en moyenne montagne sur la plaine, le Vercors et la Chartreuse, avec parfois de la bruine l'après-midi (flocons au-dessus de 1 400-1 600 m). +8 à +12 °C en plaine, +1/+3 °C vers 1 500 m, isotherme 0 °C vers 1 900 m, vent de nord-ouest modéré.",
+        "Mardi 29, beau à l'est du Grésivaudan et doux sur les pentes sud, grisaille persistante sur une bonne partie du reste du département. +7 à +11 °C en plaine, isotherme 0 °C vers 2 800 m.",
+        "Mercredi 30, voile de plus en plus épais puis ciel couvert en soirée ; précipitations dans la nuit, neige d'abord vers 1 500-1 700 m puis 1 000-1 200 m. Encore doux en journée (+9 à +13 °C en plaine), vent de sud.",
+        "Jeudi 31 et jusqu'au week-end, temps perturbé et durable : averses de pluie fréquentes en plaine, neige très fréquente dès 900-1 100 m en montagne. Cumuls importants sur l'ensemble de l'épisode, souvent plus de 50 cm dès 1 200-1 400 m. Confiance plutôt bonne, sauf sur l'étendue des nuages bas lundi.",
+        "Aucune vigilance en cours ni prévue pour demain."
       ],
       "jours": {
-        "2026-12-26": "Très doux en montagne au-dessus de la mer de nuages, grisaille à l'ouest. +8 à +12 °C en plaine.",
-        "2026-12-27": "Averses le matin, neige dès 1 200 à 1 400 m, 2 à 5 cm en général. Nettement plus frais en altitude.",
-        "2026-12-28": "Nuages bas à l'ouest, grand soleil à l'est. +8 à +12 °C en plaine, isotherme 0 °C vers 2 100 m.",
-        "2026-12-29": "Bancs de nuages bas à l'ouest, ensoleillé à l'est. +6 à +11 °C en plaine.",
-        "2026-12-30": "Ensoleillé le matin, le ciel se charge l'après-midi.",
-        "2026-12-31": "Temps bien perturbé, neige en montagne, pluie en plaine."
+        "2026-12-27": "Averses le matin, neige en montagne, éclaircies l'après-midi surtout au sud. Plus frais.",
+        "2026-12-28": "Nuages bas et bruine possible à l'ouest, soleil en altitude et à l'est. +8 à +12 °C en plaine.",
+        "2026-12-29": "Beau à l'est, grisaille à l'ouest. +7 à +11 °C en plaine.",
+        "2026-12-30": "Ciel qui se charge, pluie et neige dans la nuit (1 500 puis 1 000-1 200 m).",
+        "2026-12-31": "Perturbé : pluie en plaine, neige dès 900 à 1 100 m.",
+        "2027-01-01": "Toujours perturbé, neige dès la basse montagne, pluie en plaine.",
+        "2027-01-02": "Perturbé, gros cumuls de neige sur l'épisode (souvent plus de 50 cm dès 1 200-1 400 m)."
       }
     },
     {
@@ -50,43 +53,46 @@
         "73",
         "05"
       ],
-      "publie": "2026-12-26T18:10:00+01:00",
-      "titre": "Douceur printanière aujourd'hui, petites chutes de neige dimanche, perturbation pour la Saint-Sylvestre",
+      "publie": "2026-12-27T17:26:00+01:00",
+      "titre": "Soleil en altitude jusqu'à mercredi, puis fortes chutes de neige de la Saint-Sylvestre au week-end",
       "points": [
-        "Aujourd'hui, ensoleillé et doux en montagne et dans la plupart des vallées internes, très doux sur les pentes sud ; seule la combe de Savoie et les vallées de l'ouest peuvent rester sous la grisaille. Vers 1 500 m, +2/+5 °C le matin et +7/+11 °C l'après-midi. Isotherme 0 °C vers 3 700 m, vent faible de nord.",
-        "Dimanche 27, changement de temps. En Savoie, les averses touchent surtout la matinée des Bauges à Belledonne et vers le Beaufortain, avec des flocons dès 1 200 à 1 400 m. De la Vanoise à la Maurienne, et plus encore vers les Hautes-Alpes, les averses restent rares et des éclaircies reviennent dès la fin de matinée.",
-        "Cumuls : traces à 2 cm vers 1 400 m dans le sud-est de la Savoie, 2 à 5 cm ailleurs ; au-dessus de 1 900 m, 1 à 3 cm en Vanoise sud et Maurienne, 3 à 5 cm plus au nord. Vers 1 500 m, −5/−2 °C le matin et +2/+4 °C l'après-midi, isotherme 0 °C de 1 800 à 1 400 m, vent modéré de nord-nord-ouest.",
-        "Lundi 28 et mardi 29, le soleil domine largement à l'est des Préalpes, plus frais le matin (−7/−3 °C vers 1 500 m lundi). Mercredi 30, le ciel se charge l'après-midi, puis jeudi 31 temps bien perturbé et neigeux en montagne. Les Hautes-Alpes, plus au sud, sont moins détaillées : tendance proche de la Haute-Maurienne. Confiance plutôt bonne."
+        "Lundi 28, soleil dominant en haute montagne et dans les vallées internes (Tarentaise, Maurienne, Hautes-Alpes), nuages bas tenaces sur l'avant-pays et les Bauges avec un peu de bruine possible l'après-midi. Vers 1 500 m, −3/0 °C le matin et +1/+3 °C l'après-midi, isotherme 0 °C vers 1 900 m, vent de nord-ouest modéré.",
+        "Mardi 29, bien ensoleillé à l'est de la combe de Savoie, assez doux sur les versants sud l'après-midi ; grisaille sur l'avant-pays savoyard. Vers 1 500 m, +2/+6 °C l'après-midi, isotherme 0 °C vers 2 800 m.",
+        "Mercredi 30, soleil voilé puis ciel couvert ; neige dans la nuit, d'abord vers 1 500-1 700 m puis 1 000-1 200 m, vent de sud. Jeudi 31 et jusqu'au week-end, épisode neigeux durable dès 900-1 100 m, avec souvent plus de 50 cm cumulés dès 1 200-1 400 m sur la Savoie. Les Hautes-Alpes, plus au sud, sont moins détaillées : tendance proche de la Haute-Maurienne.",
+        "Vigilance jaune vent ce dimanche dans les Hautes-Alpes, jusqu'à minuit. Rien en Savoie, et aucune vigilance prévue demain. Confiance plutôt bonne."
       ],
       "jours": {
-        "2026-12-26": "Ensoleillé et très doux en altitude, +7 à +11 °C vers 1 500 m. Grisaille possible en combe de Savoie.",
-        "2026-12-27": "Averses de neige le matin au nord dès 1 200 à 1 400 m, 2 à 5 cm ; rares averses vers la Maurienne et les Hautes-Alpes. Plus frais.",
-        "2026-12-28": "Grand soleil en montagne, froid le matin, isotherme 0 °C vers 2 100 m.",
-        "2026-12-29": "Bien ensoleillé à l'est des Préalpes.",
-        "2026-12-30": "Ensoleillé le matin, le ciel se charge l'après-midi.",
-        "2026-12-31": "Temps bien perturbé, neige en montagne."
+        "2026-12-27": "Neige le matin au nord, éclaircies l'après-midi. Vigilance jaune vent dans les Hautes-Alpes jusqu'à minuit.",
+        "2026-12-28": "Soleil en altitude et dans les vallées internes, nuages bas sur l'avant-pays. +1/+3 °C vers 1 500 m.",
+        "2026-12-29": "Bien ensoleillé à l'est, doux en versant sud. Isotherme 0 °C vers 2 800 m.",
+        "2026-12-30": "Ciel qui se charge, neige dans la nuit dès 1 500 puis 1 000-1 200 m.",
+        "2026-12-31": "Neige très fréquente dès 900 à 1 100 m.",
+        "2027-01-01": "Toujours neigeux en montagne, pluie et grisaille en plaine.",
+        "2027-01-02": "Toujours perturbé, cumuls importants (souvent plus de 50 cm dès 1 200-1 400 m)."
       }
     },
     {
       "deps": [
         "74"
       ],
-      "publie": "2026-12-26T18:10:00+01:00",
-      "titre": "Beau et doux aujourd'hui, neige en matinée dimanche surtout dans le Chablais, fin d'année perturbée",
+      "publie": "2026-12-27T17:26:00+01:00",
+      "titre": "Beau et sec en montagne jusqu'à mercredi, puis épisode neigeux marqué et froid pour le Nouvel An",
       "points": [
-        "Aujourd'hui, beau temps ensoleillé et ambiance douce. Vers 1 000 m, −1 °C au lever et +4 °C l'après-midi ; vers 2 000 m, +7 puis +9 °C. Vent de nord-est sensible le matin en haute montagne (50 km/h vers 4 000 m), puis plus faible. Ciel voilé puis couvert dans la nuit.",
-        "Dimanche 27, la Haute-Savoie est le secteur le plus concerné : averses fréquentes en matinée avec des flocons dès 1 200 à 1 400 m, puis passages nuageux et éclaircies l'après-midi, le beau temps revenant d'abord en altitude. Cumuls de 2 à 5 cm vers 1 400 m et de 5 à 10 cm au-dessus de 1 900 m, les plus forts dans le Chablais ; plutôt 1 à 3 cm dans la vallée de Chamonix.",
-        "Net rafraîchissement dimanche : −2/+3 °C vers 1 000 m, −1 puis −2 °C vers 2 000 m, et vent fort de nord-ouest sur les sommets (80 à 90 km/h vers 4 000 m). Ciel qui se dégage dans la nuit.",
-        "Lundi 28 et mardi 29, temps sec et frais, soleil dominant en montagne mais nuages bas tenaces du Léman à l'Albanais : 0/+3 °C lundi, −3/+2 °C mardi vers 1 000 m. Mercredi 30, le ciel se charge l'après-midi ; le 31, perturbation neigeuse avec une limite pluie-neige vers 1 100 m. Confiance moyenne (3 sur 5) jusqu'au 1er janvier, plus faible ensuite."
+        "Ce dimanche, quelques gouttes en vallée le matin et 3 cm de neige vers 2 000 m, puis éclaircies l'après-midi, le beau temps revenant d'abord en altitude. Vent fort de nord-ouest sur les sommets (80 à 100 km/h vers 4 000 m). Ciel dégagé cette nuit.",
+        "Lundi 28, beau et ensoleillé en montagne, ambiance douce l'après-midi : −2/+3 °C vers 1 000 m, −4/+1 °C vers 2 000 m ; vent de nord encore fort en haute montagne (70 à 90 km/h). Nuages bas probables du Léman à l'Albanais. Mardi 29, sec et frais (−2/+2 °C vers 1 000 m), soleil à l'est de l'Arve.",
+        "Mercredi 30, ciel qui se voile puis se couvre (−3/+4 °C vers 1 000 m) ; la neige arrive dans la nuit, avec une limite pluie-neige vers 1 100 m. Jeudi 31, neige fréquente avec une limite qui descend de 900 à 700 m.",
+        "Du 1er au 3 janvier, temps perturbé et froid : −5/+1 °C puis −7/0 °C vers 1 000 m. Cumuls importants sur l'ensemble de l'épisode, souvent plus de 50 cm dès 1 200-1 400 m. Confiance moyenne (3 sur 5) jusqu'au 2 janvier, plus faible ensuite.",
+        "Aucune vigilance en cours ni prévue pour demain."
       ],
       "jours": {
-        "2026-12-26": "Beau et doux, −1 / +4 °C vers 1 000 m, +9 °C vers 2 000 m. Voile en soirée.",
-        "2026-12-27": "Neige le matin dès 1 200 à 1 400 m, 5 à 10 cm en altitude dans le Chablais, éclaircies l'après-midi. Plus frais.",
-        "2026-12-28": "Sec et frais, soleil en montagne, nuages bas vers le Léman. 0 / +3 °C vers 1 000 m.",
-        "2026-12-29": "Sec et frais, −3 / +2 °C vers 1 000 m.",
-        "2026-12-30": "Froid le matin (−5 °C vers 1 000 m), ciel qui se charge l'après-midi.",
-        "2026-12-31": "Perturbation neigeuse, limite pluie-neige vers 1 100 m. Confiance moyenne.",
-        "2027-01-01": "Froid, −5 / −1 °C vers 1 000 m. Confiance moyenne."
+        "2026-12-27": "Gouttes le matin en vallée, 3 cm vers 2 000 m, éclaircies l'après-midi. Vent fort sur les sommets.",
+        "2026-12-28": "Beau et ensoleillé, doux l'après-midi : −2/+3 °C vers 1 000 m. Nuages bas vers le Léman.",
+        "2026-12-29": "Sec et frais, −2/+2 °C vers 1 000 m.",
+        "2026-12-30": "Ciel qui se couvre, neige dans la nuit, limite vers 1 100 m.",
+        "2026-12-31": "Neige fréquente, limite de 900 à 700 m.",
+        "2027-01-01": "Froid et perturbé, −5/+1 °C vers 1 000 m. Confiance moyenne.",
+        "2027-01-02": "Froid, −7/0 °C vers 1 000 m, neige. Confiance moyenne.",
+        "2027-01-03": "Froid, −6/−1 °C vers 1 000 m. Confiance faible."
       }
     },
     {
@@ -94,18 +100,16 @@
         "06",
         "83"
       ],
-      "publie": "2026-12-26T18:10:00+01:00",
-      "titre": "Encore doux et sec ce samedi, mistral fort dimanche dans le Var, retour possible de la pluie mercredi",
+      "publie": "2026-12-27T17:26:00+01:00",
+      "titre": "Mistral violent ce dimanche dans le Var, calme sur la Côte d'Azur, sec jusqu'à mardi",
       "points": [
-        "Noël a battu plusieurs records mensuels de douceur dans le Var et les Alpes-Maritimes, jusqu'à plus de 23 °C dans l'intérieur varois et près de 20 °C à plus de 1 000 m d'altitude dans l'arrière-pays niçois, sous l'effet d'un air descendant asséché par les reliefs.",
-        "Aujourd'hui, ensoleillé après quelques nuages bas matinaux près des côtes, puis voile d'altitude en soirée. Maximales de 15 à 18 °C sur le littoral et le proche intérieur, 12 à 16 °C dans le moyen-pays, 3 à 8 °C vers 2 000 m. Vent faible, brises l'après-midi ; reprise d'ouest à nord-ouest en soirée sur l'ouest du Var et les Préalpes de Grasse. Mer belle côté niçois, encore agitée au large de Toulon le matin.",
-        "Dimanche 27, nuages parfois denses le matin puis éclaircies plus larges l'après-midi, temps surtout sec avec un faible risque d'ondée en fin de journée côté Alpes-Maritimes. Fort mistral dans l'ouest et le centre du Var : rafales de 60 à 80 km/h, 90 à 100 km/h sur les caps, les îles et les reliefs exposés. Températures en baisse : maximales de 6 à 15 °C dans les Alpes-Maritimes et 8 à 16 °C dans le Var.",
-        "Lundi 28 et mardi 29, temps sec et lumineux sous l'anticyclone. Mercredi 30, retour possible de précipitations, neigeuses en montagne ; jeudi 31, temps plus changeant avec un vent d'ouest à nord-ouest qui pourrait souffler fort pour le réveillon et un rafraîchissement plus net, surtout sur les reliefs. Chronologie encore à affiner.",
-        "Vigilance jaune vent prévue demain dimanche dans le Var. Rien de particulier dans les Alpes-Maritimes."
+        "Ce dimanche, le mistral souffle fort sur le Var : rafales de 50 à 70 km/h dans l'ensemble, 80 à 100 km/h sur le littoral ouest, les caps et les îles (plus de 100 km/h relevés sur une île en début d'après-midi), avec un renforcement encore possible l'après-midi. Entre Fayence, Fréjus et l'Estérel, le vent reste faible. Dans les Alpes-Maritimes, brise légère sur la côte (10 à 25 km/h), 40 à 60 km/h sur les reliefs du Mercantour et de la Roya.",
+        "Temps surtout sec, avec des nuages bas tenaces près des côtes azuréennes et dans le proche intérieur (quelques gouttes possibles), de larges éclaircies ailleurs. Malgré la baisse amorcée, la douceur reste marquée : 16 à 18 °C sur le littoral varois, 13 à 15 °C sur la côte azuréenne, 9 à 12 °C dans le Haut-Var, +1 à +4 °C vers 2 000 m.",
+        "Lundi 28 et mardi 29, temps sec et lumineux sous l'anticyclone. Mercredi 30, retour possible de précipitations, neigeuses en montagne ; jeudi 31, temps plus changeant avec un vent d'ouest à nord-ouest qui pourrait souffler fort et un rafraîchissement plus net sur les reliefs. Chronologie encore à affiner.",
+        "Vigilance jaune vent dans le Var jusqu'à minuit ce soir. Rien dans les Alpes-Maritimes, et aucune vigilance prévue demain."
       ],
       "jours": {
-        "2026-12-26": "Ensoleillé et doux, 15 à 18 °C sur le littoral. Voile en soirée.",
-        "2026-12-27": "Surtout sec, fort mistral dans le Var (60 à 100 km/h), plus frais. Vigilance jaune vent (83).",
+        "2026-12-27": "Mistral violent dans le Var (80 à 100 km/h sur la côte ouest), calme sur la Côte d'Azur. Encore doux. Vigilance jaune vent (83).",
         "2026-12-28": "Sec et lumineux sous l'anticyclone.",
         "2026-12-29": "Sec et lumineux.",
         "2026-12-30": "Retour possible de précipitations, neige en montagne. À affiner.",
