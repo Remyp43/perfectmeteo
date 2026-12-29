@@ -1,48 +1,49 @@
 {
-  "maj": "2026-12-28T16:57:00+01:00",
+  "maj": "2026-12-29T13:36:00+01:00",
   "avis": [
     {
       "deps": [
         "43"
       ],
-      "publie": "2026-12-28T16:57:00+01:00",
-      "titre": "Semaine douce et grise, pluie mercredi soir, puis risque de tempête autour du 1er janvier",
+      "publie": "2026-12-29T13:36:00+01:00",
+      "titre": "Pas de froid polaire au réveillon, tempête vendredi soir, neige en basse altitude plutôt dimanche",
       "points": [
-        "Lundi 28, ciel souvent chargé avec au plus quelques gouttes, limite pluie-neige vers 1 400-1 500 m, toujours doux pour la saison (4/9 °C au Puy, 1/3 °C aux Estables). Vent de nord-ouest modeste en vallée, rafales jusqu'à 60 km/h sur les reliefs de l'est. Mardi 29, temps sec et un peu plus frais l'après-midi (2/6 °C au Puy), vent de nord-nord-ouest jusqu'à 40-45 km/h au sud et à l'est, qui tourne au sud le soir.",
-        "Mercredi 30, flux de sud et air très doux : journée la plus chaude de la semaine (jusqu'à 11-12 °C au Puy et dans les vallées), vent de sud qui se renforce (40 à 70 km/h en rafales). Un front froid apporte en soirée et la nuit suivante 5 à 10 mm de pluie, un peu plus sur les reliefs, trop peu pour soulager la sécheresse ; les sommets reblanchissent ensuite.",
-        "Jeudi 31, air plus frais et vent d'ouest-sud-ouest soutenu (40 à 70 km/h). Les pluies concernent surtout l'ouest du Massif central et la Margeride ; ailleurs, averses éparses avec une limite pluie-neige vers 800-1 000 m.",
-        "Changement de scénario pour le jour de l'An : les modèles s'accordent désormais sur une dépression qui se creuse rapidement sur la France entre vendredi 1er et samedi 2, portée par un courant-jet très puissant. Le pic de vent est attendu vendredi soir et la nuit suivante, avec des rafales possibles de 100 à 130 km/h dans l'intérieur des terres. Vendredi, l'air doux remonte à l'avant (pluie sous 1 200-1 300 m) au lieu du froid envisagé jusqu'ici.",
-        "Samedi 2, l'air froid s'engouffre derrière la dépression : la limite pluie-neige chute et des averses de neige deviennent possibles à basse altitude. Trajectoire, horaires et force des rafales restent à préciser dans les prochains jours. Aucune vigilance en cours ni prévue demain."
+        "Mardi 29, temps sec et un peu plus frais l'après-midi (2/6 °C au Puy), vent de nord-nord-ouest qui bascule au sud le soir. Mercredi 30, flux de sud et air très doux (jusqu'à 11-12 °C dans les vallées), rafales de sud de 40 à 70 km/h, puis 5 à 10 mm de pluie le soir et la nuit, un peu plus sur les reliefs.",
+        "Révision pour le réveillon : le froid marqué évoqué ces derniers jours n'est plus d'actualité. La dépression passe assez au nord et entraîne de l'air doux, ce qui fait remonter la limite pluie-neige jeudi 31 au soir.",
+        "Vendredi 1er janvier, la tempête se confirme pour la soirée et la nuit suivante, avec un vent fort sur tout le département. Les rafales envisagées hier, de 100 à 130 km/h dans l'intérieur des terres, restent l'ordre de grandeur à surveiller ; la pluie domine sous 1 200-1 300 m.",
+        "De jeudi à dimanche, les masses d'air alternent et la limite pluie-neige va beaucoup varier. L'arrivée du vrai froid et de la neige jusqu'au fond des vallées et des bassins est désormais repoussée à dimanche 3. Altitudes et horaires restent à préciser.",
+        "Aucune vigilance en cours aujourd'hui ni prévue demain."
       ],
       "jours": {
-        "2026-12-28": "Ciel chargé, quelques gouttes, doux : 4/9 °C au Puy. Rafales de nord-ouest jusqu'à 60 km/h sur l'est.",
         "2026-12-29": "Sec, un peu plus frais l'après-midi : 2/6 °C au Puy. Vent qui tourne au sud le soir.",
         "2026-12-30": "Très doux (jusqu'à 11-12 °C), vent de sud fort. Pluie en soirée et la nuit, 5 à 10 mm.",
-        "2026-12-31": "Plus frais et venteux d'ouest-sud-ouest, averses éparses, neige dès 800 à 1 000 m.",
-        "2027-01-01": "Risque de tempête : air doux et pluie (neige au-dessus de 1 200-1 300 m), vent qui forcit jusqu'à 100-130 km/h en soirée. À confirmer.",
-        "2027-01-02": "Fin de la tempête, retour du froid : averses de neige possibles à basse altitude. Confiance moyenne."
+        "2026-12-31": "Venteux et assez doux pour la saison, pas de froid polaire au réveillon. Limite pluie-neige en hausse le soir.",
+        "2027-01-01": "Tempête confirmée en soirée et la nuit : rafales possibles de 100 à 130 km/h. Pluie sous 1 200-1 300 m.",
+        "2027-01-02": "Après la tempête, limite pluie-neige très fluctuante. Le froid tarde à gagner les vallées. Confiance moyenne.",
+        "2027-01-03": "Retour du froid : neige possible jusqu'en basse altitude, dans les vallées et les bassins. À confirmer."
       }
     },
     {
       "deps": [
         "38"
       ],
-      "publie": "2026-12-28T16:57:00+01:00",
-      "titre": "Grisaille à l'ouest en début de semaine, épisode neigeux dès le 30 au soir et risque de fort vent pour le Nouvel An",
+      "publie": "2026-12-29T13:36:00+01:00",
+      "titre": "Mer de nuages aujourd'hui, vent de sud fort mercredi, tempête possible le 1er janvier puis neige basse",
       "points": [
-        "Lundi 28, soleil en haute montagne et dans les vallées internes, mais nuages bas épais et tenaces sur la plaine, le Vercors et la Chartreuse, avec un peu de bruine possible l'après-midi (flocons au-dessus de 1 400-1 600 m). +8 à +12 °C en plaine, isotherme 0 °C vers 1 900 m, vent de nord-ouest modéré.",
-        "Mardi 29, beau à l'est du Grésivaudan et doux en pentes sud, grisaille persistante sur une bonne partie du reste du département. +7 à +11 °C en plaine, isotherme 0 °C vers 2 800 m, vent faible.",
-        "Mercredi 30, voile de plus en plus épais puis ciel couvert le soir ; précipitations dans la nuit, neige d'abord vers 1 500-1 700 m puis 1 000-1 200 m. Encore doux en journée (+9 à +13 °C en plaine), vent de sud.",
-        "Jeudi 31 et jusqu'au week-end, temps perturbé et durable : pluie fréquente en plaine, neige très fréquente dès 900-1 100 m. Cumuls importants sur l'épisode, souvent plus de 50 cm dès 1 200-1 400 m.",
-        "Nouveau : une dépression potentiellement très creuse pourrait traverser la France vers le jour de l'An. Rafales envisagées de 80 à 100 km/h en plaine (localement 110 km/h) et de 130 à 140 km/h sur les reliefs, surtout vendredi après-midi et soir. Valeurs encore incertaines. Aucune vigilance en cours ni prévue demain."
+        "Mardi 29, grisaille épaisse et tenace en plaine et en moyenne montagne, avec un peu de bruine par endroits ; grand soleil au-dessus de la mer de nuages et dans les massifs internes. 7 à 11 °C en plaine, isotherme 0 °C vers 2 600 m, vent de nord faible à modéré. Confiance 4 sur 5.",
+        "Mercredi 30, vigilance jaune vent. Le vent tourne au sud et forcit : rafales de 50 à 80 km/h sur l'ouest du département, les collines du Nord-Isère et les Chambarans, 30 à 60 km/h ailleurs, 40 à 80 km/h en montagne. Encore doux (8 à 13 °C en plaine). Précipitations la nuit, surtout sur les massifs, neige vers 1 400-1 500 m puis 1 200 m en fin de nuit.",
+        "Jeudi 31, éclaircies parfois belles en plaine, surtout côté vallée du Rhône, sous un vent d'ouest assez fort (jusqu'à 60 km/h, 60 à 100 km/h en montagne). Averses l'après-midi sur Belledonne et l'Oisans, neige vers 800 m puis 700 m au réveillon. Doux en plaine : 9 à 12 °C.",
+        "Vendredi 1er janvier, une dépression très creuse passe sur le nord du pays. Matinée calme, puis vent de sud en forte hausse l'après-midi : rafales de 80 à 100 km/h en plaine en fin de journée et en soirée, jusqu'à 130-140 km/h en montagne. Pluie parfois modérée de l'après-midi au milieu de la nuit, limite pluie-neige qui remonte vers 1 000-1 200 m puis redescend vers 600 m. Confiance 3 sur 5, scénario à suivre de près.",
+        "Cumuls de mercredi soir à vendredi soir : 3 à 10 mm en plaine, jusqu'à 20 mm sur les Terres-Froides et les Chambarans, 25 à 40 mm sur le Grésivaudan, la Chartreuse, le Vercors et la Matheysine, 40 à 80 mm sur Belledonne, l'Oisans et le Trièves. Neige : quelques centimètres vers 1 000 m, 30 à 50 cm au-dessus de 1 700 m, 50 à 80 cm au-dessus de 2 000 m. Samedi 2, averses avec neige vers 400-600 m, puis neige possible en plaine la nuit suivante ; courte accalmie dimanche et lundi, avant un retour perturbé et un net redoux possible."
       ],
       "jours": {
-        "2026-12-28": "Nuages bas et bruine possible à l'ouest, soleil en altitude et à l'est. +8 à +12 °C en plaine.",
-        "2026-12-29": "Beau à l'est, grisaille à l'ouest. +7 à +11 °C en plaine.",
-        "2026-12-30": "Ciel qui se charge, pluie et neige dans la nuit (1 500 puis 1 000-1 200 m).",
-        "2026-12-31": "Perturbé : pluie en plaine, neige dès 900 à 1 100 m.",
-        "2027-01-01": "Perturbé, neige dès la basse montagne. Risque de vent violent l'après-midi et le soir (80 à 110 km/h en plaine). À confirmer.",
-        "2027-01-02": "Toujours perturbé, gros cumuls de neige sur l'épisode (souvent plus de 50 cm dès 1 200-1 400 m)."
+        "2026-12-29": "Grisaille tenace et bruine possible en plaine, soleil au-dessus de 2 000 m. 7 à 11 °C en plaine.",
+        "2026-12-30": "Vigilance jaune vent. Vent de sud fort (jusqu'à 80 km/h à l'ouest), doux. Neige la nuit vers 1 400 puis 1 200 m.",
+        "2026-12-31": "Éclaircies en plaine, vent d'ouest assez fort. Averses en montagne, neige vers 800 puis 700 m le soir.",
+        "2027-01-01": "Tempête possible : rafales de 80 à 100 km/h en plaine en soirée, 130-140 km/h en montagne. Pluie l'après-midi et le soir. Confiance 3/5.",
+        "2027-01-02": "Averses, neige vers 400-600 m, possible jusqu'en plaine la nuit. 3 à 6 °C. Confiance 2/5.",
+        "2027-01-03": "Courte accalmie attendue. Confiance faible.",
+        "2027-01-04": "Accalmie avant le retour d'un temps perturbé. Confiance faible."
       }
     },
     {
@@ -50,45 +51,46 @@
         "73",
         "05"
       ],
-      "publie": "2026-12-27T17:26:00+01:00",
-      "titre": "Soleil en altitude jusqu'à mercredi, puis fortes chutes de neige de la Saint-Sylvestre au week-end",
+      "publie": "2026-12-29T13:36:00+01:00",
+      "titre": "Grand soleil en altitude jusqu'à mercredi, neige dès mercredi soir et tempête en altitude au Nouvel An",
       "points": [
-        "Lundi 28, soleil dominant en haute montagne et dans les vallées internes (Tarentaise, Maurienne, Hautes-Alpes), nuages bas tenaces sur l'avant-pays et les Bauges avec un peu de bruine possible l'après-midi. Vers 1 500 m, −3/0 °C le matin et +1/+3 °C l'après-midi, isotherme 0 °C vers 1 900 m, vent de nord-ouest modéré.",
-        "Mardi 29, bien ensoleillé à l'est de la combe de Savoie, assez doux sur les versants sud l'après-midi ; grisaille sur l'avant-pays savoyard. Vers 1 500 m, +2/+6 °C l'après-midi, isotherme 0 °C vers 2 800 m.",
-        "Mercredi 30, soleil voilé puis ciel couvert ; neige dans la nuit, d'abord vers 1 500-1 700 m puis 1 000-1 200 m, vent de sud. Jeudi 31 et jusqu'au week-end, épisode neigeux durable dès 900-1 100 m, avec souvent plus de 50 cm cumulés dès 1 200-1 400 m sur la Savoie. Les Hautes-Alpes, plus au sud, sont moins détaillées : tendance proche de la Haute-Maurienne.",
-        "Vigilance jaune vent ce dimanche dans les Hautes-Alpes, jusqu'à minuit. Rien en Savoie, et aucune vigilance prévue demain. Confiance plutôt bonne."
+        "Mardi 29, soleil quasi sans partage dans les massifs et les vallées internes (Tarentaise, Maurienne, Hautes-Alpes) ; nuages bas étendus et tenaces sur l'avant-pays et les Préalpes. Vers 1 500 m, −4/0 °C le matin et +2/+6 °C l'après-midi, isotherme 0 °C vers 2 600 m, vent de nord faible.",
+        "Mercredi 30, nuages élevés de plus en plus épais, vent de sud qui se lève ; précipitations généralisées en fin de soirée, neige vers 1 400-1 700 m puis 1 300-1 500 m en fin de nuit. Encore doux : +3/+6 °C vers 1 500 m, isotherme 0 °C de 2 700 à 2 000 m.",
+        "Jeudi 31, temps hivernal en montagne avec averses très fréquentes, limite pluie-neige de 1 000-1 200 m à 800-1 000 m, vent d'ouest-sud-ouest modéré à sensible. Cumuls de mercredi soir à vendredi matin : vers 1 600 m, 15 à 20 cm dans les Bauges et en Haute-Maurienne, 25 à 35 cm ailleurs ; au-dessus de 2 100 m, 35 à 45 cm, jusqu'à 45-55 cm sur le Beaufortain et la Lauzière.",
+        "Vendredi 1er janvier, accalmie relative le matin puis nouvelles précipitations soutenues l'après-midi (neige vers 800-1 000 m puis 1 100-1 300 m), et tempête en altitude la nuit suivante. Samedi et dimanche, giboulées de neige fréquentes dès la basse montagne. Les Hautes-Alpes, plus au sud, sont moins détaillées : tendance proche de la Haute-Maurienne.",
+        "Confiance relativement bonne jusqu'à jeudi, moyenne ensuite. Aucune vigilance en cours ni prévue demain en Savoie et dans les Hautes-Alpes."
       ],
       "jours": {
-        "2026-12-28": "Soleil en altitude et dans les vallées internes, nuages bas sur l'avant-pays. +1/+3 °C vers 1 500 m.",
-        "2026-12-29": "Bien ensoleillé à l'est, doux en versant sud. Isotherme 0 °C vers 2 800 m.",
-        "2026-12-30": "Ciel qui se charge, neige dans la nuit dès 1 500 puis 1 000-1 200 m.",
-        "2026-12-31": "Neige très fréquente dès 900 à 1 100 m.",
-        "2027-01-01": "Toujours neigeux en montagne, pluie et grisaille en plaine.",
-        "2027-01-02": "Toujours perturbé, cumuls importants (souvent plus de 50 cm dès 1 200-1 400 m)."
+        "2026-12-29": "Soleil en montagne et dans les vallées internes, nuages bas sur l'avant-pays. +2/+6 °C vers 1 500 m.",
+        "2026-12-30": "Ciel qui se charge, vent de sud. Neige en fin de soirée dès 1 400-1 700 m, puis 1 300 m.",
+        "2026-12-31": "Averses très fréquentes en montagne, neige dès 800-1 000 m. Vent d'ouest-sud-ouest.",
+        "2027-01-01": "Accalmie le matin, neige soutenue l'après-midi (limite 800 puis 1 200 m). Tempête en altitude la nuit.",
+        "2027-01-02": "Giboulées de neige fréquentes dès la basse montagne. Confiance moyenne.",
+        "2027-01-03": "Giboulées de neige dès la basse montagne, temps toujours perturbé. Confiance moyenne."
       }
     },
     {
       "deps": [
         "74"
       ],
-      "publie": "2026-12-28T16:57:00+01:00",
-      "titre": "Soleil jusqu'à mardi, neige dès mercredi soir et net coup de froid début janvier",
+      "publie": "2026-12-29T13:36:00+01:00",
+      "titre": "Beau aujourd'hui, neige dès mercredi soir, gros cumuls puis vrai froid début janvier",
       "points": [
-        "Lundi 28, belles éclaircies le matin puis soleil l'après-midi, quelques nuages en moyenne montagne. Vers 1 000 m, 0 °C le matin et +3 °C l'après-midi ; vers 2 000 m, −1/+1 °C. Vent de nord-ouest encore très fort en haute montagne le matin (autour de 110 km/h vers 4 000 m), puis 60 à 70 km/h. Nuages bas probables du Léman à l'Albanais.",
-        "Mardi 29, beau et ensoleillé après quelques nuages de fond de vallée le matin ; nuit froide (−4 à −5 °C vers 1 000 m) puis +5 °C l'après-midi. Le ciel se voile en fin de nuit suivante.",
-        "Mercredi 30, ciel qui se couvre, −4/+4 °C vers 1 000 m ; la neige arrive la nuit avec une limite vers 1 100-1 400 m. Jeudi 31, neige fréquente avec une limite qui descend de 1 200 m le matin à 900 m l'après-midi puis 600 m la nuit.",
-        "Vendredi 1er janvier, neige jusqu'en vallée le matin (limite vers 500 m), −3/+1 °C vers 1 000 m. Le froid s'installe ensuite : −3/0 °C samedi, −7/−2 °C dimanche et jusqu'à −11 °C le matin lundi 4. Cumuls de neige importants sur l'épisode, souvent plus de 50 cm dès 1 200-1 400 m.",
-        "Confiance moyenne (3 sur 5) jusqu'au 2 janvier, plus faible ensuite. Un risque de vent fort autour du 1er janvier est évoqué pour les départements voisins. Aucune vigilance en cours ni prévue demain."
+        "Mardi 29, ensoleillé en montagne, nuages bas possibles du Léman à l'Albanais. Vers 1 000 m, −2 °C le matin et +5 °C l'après-midi ; vers 2 000 m, 0/+3 °C. Vent de nord-ouest jusqu'à 50 km/h vers 4 000 m, 60 km/h la nuit. Ciel clair en soirée, puis voilé et couvert en fin de nuit.",
+        "Mercredi 30, ciel couvert, vent de sud-ouest fort en altitude l'après-midi (50 km/h vers 2 000 m, 80 km/h vers 4 000 m). −2/+6 °C vers 1 000 m. Pluie la nuit, neige au-dessus de 1 500 m puis 1 200 m ; environ 15 cm vers 2 000 m et 20 cm vers 4 000 m dès cette première nuit.",
+        "Jeudi 31, limite pluie-neige de 900 m le matin à 700 m l'après-midi et 600 m la nuit. Vendredi 1er, neige vers 600 m le matin, limite qui remonte vers 900-1 000 m l'après-midi et la nuit avec le passage de la tempête en altitude. Samedi 2, limite en baisse de 600 à 400 m. Cumuls de mercredi soir à vendredi matin : 10 à 20 cm vers 1 100 m, 25 à 40 cm vers 1 600 m, 35 à 55 cm au-dessus de 2 100 m, les plus gros totaux sur le massif du Mont-Blanc.",
+        "Le froid s'installe ensuite : −6/−1 °C vers 1 000 m dimanche 3, jusqu'à −12/−3 °C lundi 4, puis −7/+1 °C mardi 5. Confiance moyenne (3 sur 5) jusqu'à lundi, plus faible mardi.",
+        "Aucune vigilance en cours ni prévue demain."
       ],
       "jours": {
-        "2026-12-28": "Ensoleillé, 0/+3 °C vers 1 000 m. Vent fort de nord-ouest en haute montagne le matin.",
-        "2026-12-29": "Beau et ensoleillé, −4/+5 °C vers 1 000 m. Ciel voilé en fin de nuit.",
-        "2026-12-30": "Ciel qui se couvre, −4/+4 °C vers 1 000 m. Neige la nuit, limite vers 1 100-1 400 m.",
-        "2026-12-31": "Neige fréquente, limite de 1 200 m à 600 m en soirée.",
-        "2027-01-01": "Neige jusqu'en vallée le matin, −3/+1 °C vers 1 000 m.",
-        "2027-01-02": "Froid et perturbé, −3/0 °C vers 1 000 m. Confiance moyenne.",
-        "2027-01-03": "Plus froid, −7/−2 °C vers 1 000 m. Confiance faible.",
-        "2027-01-04": "Très froid le matin, −11/−1 °C vers 1 000 m. Confiance faible."
+        "2026-12-29": "Ensoleillé, −2/+5 °C vers 1 000 m. Nuages bas possibles du Léman à l'Albanais. Ciel couvert en fin de nuit.",
+        "2026-12-30": "Couvert, vent fort en altitude. Pluie la nuit, neige au-dessus de 1 500 puis 1 200 m.",
+        "2026-12-31": "Neige fréquente, limite de 900 m le matin à 600 m la nuit.",
+        "2027-01-01": "Neige vers 600 m le matin, limite remontant vers 900-1 000 m. Tempête en altitude la nuit.",
+        "2027-01-02": "Toujours perturbé, limite pluie-neige en baisse de 600 à 400 m.",
+        "2027-01-03": "Plus froid, −6/−1 °C vers 1 000 m. Confiance 3/5.",
+        "2027-01-04": "Très froid le matin, −12/−3 °C vers 1 000 m. Confiance 3/5.",
+        "2027-01-05": "Un peu moins froid, −7/+1 °C vers 1 000 m. Confiance 2/5."
       }
     },
     {
@@ -96,18 +98,17 @@
         "06",
         "83"
       ],
-      "publie": "2026-12-28T16:57:00+01:00",
-      "titre": "Sec et lumineux jusqu'à mardi, pluie mercredi soir, réveillon venté et plus frais",
+      "publie": "2026-12-29T13:36:00+01:00",
+      "titre": "Ensoleillé et doux aujourd'hui, pluie mercredi soir, réveillon venté et plus frais",
       "points": [
-        "Lundi 28, soleil dominant avec quelques voiles d'altitude, vent nettement plus faible que la veille. Alpes-Maritimes : 14 à 16 °C sur le littoral, 11 à 14 °C dans le moyen-pays, gel matinal dans les hautes vallées. Var : 14 à 16 °C en plaine et sur la côte, 7 à 11 °C dans le Haut-Var ; vent d'ouest-nord-ouest qui reprend le soir sur l'extrême ouest varois (jusqu'à 45-50 km/h vers Sicié). Mer agitée à forte au large de l'ouest varois (1,5 à 2 m le soir), calme à l'est.",
-        "Mardi 29, temps sec et lumineux, brises faibles ; quelques nuages bas près du littoral et dans certaines plaines varoises, très faible risque de gouttes le soir près de la mer. Maxima de 6 à 15 °C du nord au sud.",
-        "Mercredi 30, ciel bien plus nuageux, bruines ou faibles pluies possibles en journée puis précipitations plus nettes le soir et la nuit, avec de la neige vers 1 800-2 000 m sur le Mercantour. Jeudi 31, pluie en fin de nuit et le matin surtout dans les Alpes-Maritimes, puis éclaircies par l'ouest ; vent d'ouest à nord-ouest en hausse (40 à 60 km/h, localement 70 km/h). Réveillon plutôt sec mais venté et plus frais.",
-        "Vendredi 1er janvier, matinée souvent ensoleillée et froide dans l'arrière-pays, puis nuages en hausse et quelques précipitations possibles le soir sur les reliefs. Mistral soutenu dans le Var (40 à 60 km/h, 70 à 80 km/h sur les secteurs exposés). Ensuite, passage perturbé possible vers le 2 janvier, neigeux en montagne, avant un temps plus sec vers les 4-5 janvier. Tendance à affiner.",
+        "Mardi 29, temps sec et largement ensoleillé, vent faible. Alpes-Maritimes : nuages bas le matin sur l'ouest du littoral et le proche intérieur, puis de nouveau en fin de journée entre Nice et Menton, avec quelques gouttes très localisées possibles. Var : brumes et nuages bas le matin sur l'est du littoral et quelques plaines, puis soleil généreux l'après-midi. Petites gelées possibles au réveil dans les secteurs froids ; 11 à 14 °C dans l'intérieur, 13 à 16 °C sur le littoral.",
+        "Mercredi 30, ciel bien plus nuageux, bruines ou faibles pluies possibles en journée puis précipitations plus nettes le soir et la nuit, avec de la neige vers 1 800-2 000 m sur le Mercantour.",
+        "Jeudi 31, pluie en fin de nuit et le matin surtout dans les Alpes-Maritimes, puis éclaircies par l'ouest ; vent d'ouest à nord-ouest en hausse (40 à 60 km/h, localement 70 km/h). Réveillon plutôt sec mais venté et plus frais.",
+        "Vendredi 1er janvier, matinée souvent ensoleillée et froide dans l'arrière-pays, puis nuages en hausse et quelques précipitations possibles le soir sur les reliefs. Mistral soutenu dans le Var (40 à 60 km/h, 70 à 80 km/h sur les secteurs exposés). Passage perturbé possible vers le 2 janvier, neigeux en montagne. Tendance à affiner.",
         "Aucune vigilance en cours ni prévue demain dans les deux départements."
       ],
       "jours": {
-        "2026-12-28": "Soleil et voiles d'altitude, vent faible. 14 à 16 °C sur le littoral. Mer forte au large de l'ouest varois le soir.",
-        "2026-12-29": "Sec et lumineux, brises faibles. Nuages bas possibles près des côtes.",
+        "2026-12-29": "Ensoleillé et sec, nuages bas près des côtes le matin et en fin de journée. 13 à 16 °C sur le littoral.",
         "2026-12-30": "Très nuageux, pluie surtout le soir et la nuit, neige vers 1 800-2 000 m.",
         "2026-12-31": "Pluie le matin (surtout 06), puis éclaircies. Vent d'ouest à nord-ouest jusqu'à 60-70 km/h, plus frais.",
         "2027-01-01": "Ensoleillé puis plus nuageux, mistral soutenu dans le Var (jusqu'à 70-80 km/h). Froid au réveil dans l'arrière-pays.",
